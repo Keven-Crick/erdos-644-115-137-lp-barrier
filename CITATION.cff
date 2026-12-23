@@ -2,13 +2,16 @@ cff-version: 1.2.0
 message: "If you use this paper, code or data, please cite it as below."
 type: software
 title: "An Exact Linear-Programming Barrier at 115/137 for a Local Configuration System Related to Erdős Problem #644"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-23
-doi: "10.5281/zenodo.25552998"
+doi: "10.5281/zenodo.25560268"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25560268"
+    description: "Version DOI (1.0.1)"
+  - type: doi
     value: "10.5281/zenodo.25552998"
-    description: "Version DOI (1.0.0)"
+    description: "Version DOI (1.0.0, superseded by 1.0.1)"
   - type: doi
     value: "10.5281/zenodo.25552997"
     description: "Concept DOI (all versions)"

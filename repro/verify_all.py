@@ -180,6 +180,27 @@ def at_pointer(obj, pointer):
     return obj
 
 
+
+
+def check_strict_rows(root):
+    rec = load(root, RECEIPTS)["strict_rows_erratum"]
+    runs = rec["executed_runs"]
+    need(sorted(r["isa"] for r in runs) == ["aarch64", "x86_64"], "strict_rows: executed_runs do not cover both architectures")
+    need(all(r["verdict"] == "PASS" and r["cpp_verified"] == 256 for r in runs), "strict_rows: run did not PASS with 256 C++ checks")
+    need({r["digest"] for r in runs} == {rec["executed_digest"]}, "strict_rows: architectures disagree")
+    raw = read(root, rec["distributed_summary"])
+    need(sha(raw) == rec["distributed_summary_sha256"], "strict_rows: distributed summary hash mismatch")
+    s = json.loads(raw)
+    need(s["verdict"] == "PASS", "strict_rows: summary verdict is not PASS")
+    need(s["largest_threshold_with_strict_rows"] == "115/137", "strict_rows: threshold changed")
+    law = s["law"]
+    need((law["systems"], law["pairs"], law["keep_the_threshold"], law["close"], law["rows"]) == (256, 128, 128, 0, 28288), "strict_rows: law counts mismatch")
+    need(law["rows_with_an_absolute_term"] == [] and law["mixes_that_fail"] == [], "strict_rows: homogeneity or mix failed")
+    need(s["interval_witness"]["sweep"]["accepted"] == 75 and s["reach"]["strict_now"] == 83 and s["reach"]["A+_strict"] is True, "strict_rows: interval witness failed")
+    need(len(s["negative_controls"]) == 10 and all(v["rejected"] is True for v in s["negative_controls"].values()), "strict_rows: negative controls failed")
+    return "256 systems, 128 weak/strict pairs (0 closed), 28,288 homogeneous rows, 83 slacked rows strict at A+, 10 controls, x86_64 == aarch64"
+
+
 def check_headlines(root):
     """Every quoted number is the value at a JSON pointer, and its printed form occurs in the paper."""
     entries = load(root, f"{RESULTS}/headline_values.json")["entries"]
@@ -201,7 +222,8 @@ def check_headlines(root):
 CHECKS = {
     "sha256sums": check_sums, "hygiene": check_hygiene, "receipts": check_receipts, "farkas_identity": check_identity,
     "witness_families": check_families, "points_on_full_leaf": check_leaf, "limit_set": check_limit_set,
-    "barrier_verdicts": check_barrier, "certificate_corpus": check_corpus, "covers": check_covers, "headline_values": check_headlines,
+    "barrier_verdicts": check_barrier, "certificate_corpus": check_corpus, "covers": check_covers,
+    "strict_rows": check_strict_rows, "headline_values": check_headlines,
 }
 
 
@@ -260,6 +282,7 @@ CONTROLS = [
     ("corpus_weight_changed", "certificate_corpus", lambda r: edit(r, "data/certs_115_137.dat", "W 0 0 49", "W 0 0 48"), "corpus hash differs"),
     ("shrunken_region", "covers", cheap_cover, "at B"),
     ("wrong_headline", "headline_values", lambda r: edit_json(r, f"{RESULTS}/headline_values.json", lambda d: d["entries"][0].update(value="114/137")), "value differs"),
+    ("strict_rows_summary_tampered", "strict_rows", lambda r: edit_json(r, f"{RESULTS}/strict_rows_summary.json", lambda d: d.update(largest_threshold_with_strict_rows="114/137")), "distributed summary hash mismatch"),
     ("number_missing_from_paper", "headline_values", lambda r: edit_json(r, f"{RESULTS}/headline_values.json", lambda d: d["entries"][0].update(in_paper="116/137")), "is not in the paper"),
 ]
 

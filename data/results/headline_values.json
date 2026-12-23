@@ -527,6 +527,69 @@
    "pointer": "/computations/gi_covers/executed_digest",
    "value": "62d5afb988e5802615ba3747dcaaf4a189317b3e3ed19a2ff76f65593beb15dd",
    "in_paper": "62d5afb988e58026"
+  },
+  {
+   "id": "sr_systems",
+   "file": "data/results/strict_rows_summary.json",
+   "pointer": "/law/systems",
+   "value": 256,
+   "in_paper": "256"
+  },
+  {
+   "id": "sr_pairs",
+   "file": "data/results/strict_rows_summary.json",
+   "pointer": "/law/pairs",
+   "value": 128,
+   "in_paper": "128"
+  },
+  {
+   "id": "sr_close",
+   "file": "data/results/strict_rows_summary.json",
+   "pointer": "/law/close",
+   "value": 0,
+   "in_paper": "0"
+  },
+  {
+   "id": "sr_rows",
+   "file": "data/results/strict_rows_summary.json",
+   "pointer": "/law/rows",
+   "value": 28288,
+   "in_paper": "28,288"
+  },
+  {
+   "id": "sr_largest_threshold",
+   "file": "data/results/strict_rows_summary.json",
+   "pointer": "/largest_threshold_with_strict_rows",
+   "value": "115/137",
+   "in_paper": "115/137"
+  },
+  {
+   "id": "sr_sweep_accepted",
+   "file": "data/results/strict_rows_summary.json",
+   "pointer": "/interval_witness/sweep/accepted",
+   "value": 75,
+   "in_paper": "75"
+  },
+  {
+   "id": "sr_strict_now",
+   "file": "data/results/strict_rows_summary.json",
+   "pointer": "/reach/strict_now",
+   "value": 83,
+   "in_paper": "83"
+  },
+  {
+   "id": "sr_witness_rows",
+   "file": "data/results/strict_rows_summary.json",
+   "pointer": "/interval_witness/rows",
+   "value": 140,
+   "in_paper": "140"
+  },
+  {
+   "id": "digest_strict_rows",
+   "file": "repro/receipts/dual_isa_receipts.json",
+   "pointer": "/strict_rows_erratum/executed_digest",
+   "value": "73e1989a55b14915a3837ac2901132140ef00b034c231768cc290ae239e0ceed",
+   "in_paper": "73e1989a55b14915"
   }
  ]
 }

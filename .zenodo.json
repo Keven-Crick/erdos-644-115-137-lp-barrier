@@ -1,6 +1,6 @@
 {
-  "title": "An Exact Linear-Programming Barrier at 115/137 for a Local Configuration System Related to Erdős Problem #644",
-  "description": "Version 1.0.0. Paper (13 pages), exact-arithmetic code, certificates and an offline verifier. Upper bounds for Erdős Problem #644 assume a counterexample, record the sizes of a few intersections of its edges, and derive contradictory linear inequalities. For one such system in the case of seven edges, with 28 variables and 88 branches, we determine the exact slope at which the contradiction disappears: the system is infeasible in every branch for slopes from 115/137 up to 1, and feasible for every slope in [5/6, 115/137). Infeasibility follows from one identity between five rows, and feasibility from two explicit points, so both parts can be checked by hand. The paper describes all limit points at the threshold, states what a further inequality would have to gain to lower it, and shows by exhaustive enumeration that tests placing two already constructed edges in the same list of seven leave the threshold unchanged. Scope: 115/137 is the exact sharpness barrier of a linear-programming relaxation of a local configuration system. It is not a statement about the combinatorial quantity f(k,7). A feasible point is not a hypergraph, and nothing here is a counterexample to, or a lower bound on, f(k,7); no new upper bound is claimed. All computations use exact rational arithmetic and gave identical output on x86_64 and aarch64. The author's published upper bound for r = 7 is in the companion release doi:10.5281/zenodo.25449552 (all versions: doi:10.5281/zenodo.25382787).",
+  "title": "An Exact Linear-Programming Barrier at 115/137 for a Local Configuration System Related to Erd\u0151s Problem #644",
+  "description": "Version 1.0.1. Erratum and dual-ISA strict-row verification release under Concept DOI 10.5281/zenodo.25552997 (superseding v1.0.0, 10.5281/zenodo.25552998). Paper (14 pages), exact-arithmetic code, certificates, and an offline verifier. What v1.0.1 tightens and verifies: a post-release audit of the 302-row generator found 31 rows stated non-strictly where their source lemmas are strict (four per barrier leaf: two triangle inequalities and two pivot-case rows; zero rows stricter than their source). Consequently, feasibility on the A-B segment and the |G intersect I| = Q family holds only for the stated non-strict row set, and the 'no cover excludes any of these points' statement applies strictly to the enumerated zero-query joint (G, I) cover families. A fifth dual-ISA verified computation (strict_rows, 256 systems across all 16 barrier leaves, 128 weak/strict pairs, 28,288 homogeneous rows, 10 negative controls, bit-identical x86_64 and aarch64 digest 73e1989a55b14915...) proves the no-partial-drop homogeneity law and supplies an explicit strict-slack segment A+ to B' (75/75 mixes accepted) surviving even when all 83 slacked rows (including both triangle rows and both pivot-case rows) are made strict simultaneously. Making these rows as strict as their sources therefore leaves the barrier of the LP relaxation at 115/137, because one leaf keeps a strict segment up to it. Scope: 115/137 is strictly the sharpness barrier of a linear-programming relaxation of a local configuration system; it is not a statement about the combinatorial quantity f(k,7), not a counterexample, and not a lower bound on f(k,7). All five computations gave bit-identical output on x86_64 and aarch64; repro/verify_all.py checks 12 verification suites, 84 headline values, and 22 negative controls.",
   "upload_type": "publication",
   "publication_type": "preprint",
   "creators": [
@@ -11,9 +11,9 @@
     }
   ],
   "license": "apache-2.0",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "keywords": [
-    "Erdős Problem 644",
+    "Erd\u0151s Problem 644",
     "hypergraph transversals",
     "property (7,2)",
     "linear programming relaxation",

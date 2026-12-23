@@ -1,8 +1,8 @@
 # An exact linear-programming barrier at 115/137 for a local configuration system related to Erdős Problem #644
 
 **Author:** Keven Crick (`kevencrick@icloud.com`, ORCID [0009-0005-1705-5205](https://orcid.org/0009-0005-1705-5205)), Independent Researcher
-**Version:** 1.0.0 (December 23, 2026) · **DOI:** `10.5281/zenodo.25552998` · **Concept DOI:** `10.5281/zenodo.25552997`
-**Paper:** [`paper/main.pdf`](paper/main.pdf) (13 pages) · **License:** Apache-2.0
+**Version:** 1.0.1 (December 23, 2026) · **DOI:** `10.5281/zenodo.25560268` · **Concept DOI:** `10.5281/zenodo.25552997`
+**Paper:** [`paper/main.pdf`](paper/main.pdf) (14 pages) · **License:** Apache-2.0
 
 > **Scope.** The number `115/137` is the exact sharpness barrier of a linear-programming relaxation of a local configuration system. It is not a statement about the combinatorial quantity `f(k,7)` of Erdős Problem #644. A feasible point of the relaxation is not a hypergraph. Nothing here is a counterexample to `f(k,7)`, or a lower bound on it, and no new upper bound is claimed either.
 
@@ -15,7 +15,7 @@ A family of `k`-element sets has property `(7,2)` if any seven of its members ca
 | Statement | Evidence |
 |---|---|
 | The system is infeasible in all 88 branches for `115/137 ≤ α < 1` | hand proof: one identity between five rows |
-| The system is feasible for every `α` in `[5/6, 115/137)` | hand proof: two explicit points `A` and `B` and their combinations |
+| The stated non-strict system is feasible on `[5/6, 115/137)`, and making all weak rows as strict as their sources leaves the LP barrier at `115/137` | hand proof (`A`, `B` on stated rows; `|G ∩ I| = 2L + 2w` family) + dual-ISA `strict_rows` (`A+`–`B'`, 256 systems, 83 slacked rows strict at once, digest `73e1989a55b14915`) |
 | At the threshold every limit point has `X = Y = 4`, `w = 0`, `R = S ∈ [0,3]`, `h, h' ∈ [32,35]`, `\|G ∩ I\| ∈ [92,101]`, in units with `K = 137` | hand proof; attainment by exact solver |
 | Tests that place the two replies `G` and `I` in one list of seven edges do not move the threshold | exhaustive enumeration, and a separate search in Python |
 | A test with five anchors and two blocks cannot exclude the known point of slope `162/193`, where `G` and `I` share at least `907/7` of `193` points | hand proof and exhaustive search |
@@ -29,6 +29,14 @@ The identity behind the first line is
 All five terms on the left are nonnegative in a solution and three of them are positive, so `T/K < 115/137`.
 
 The enumeration covers 392,531 covers. Of these, 384,520 belong to the tests with `G` and `I`; the other 8,011 belong to two known tests that serve as a positive control.
+
+
+## What is new in Version 1.0.1 (Dual-ISA Strict-Rows Erratum)
+
+A post-release audit of the 302-row generator found 31 rows stated non-strictly where their source lemmas are strict (four per barrier leaf: two triangle inequalities `h <= y + c - P`, `h' <= x + c' - P` and two pivot-case rows `c + bI >= Q`, `c' + bG >= Q`; zero rows stricter than their source). Version 1.0.1:
+1. Scopes the `A`–`B` segment and `|G ∩ I| = Q` family explicitly to the stated non-strict row set, and quantifies the segment-filter check strictly to the enumerated zero-query joint `(G, I)` cover families.
+2. Adds dual-ISA verified `data/results/strict_rows_summary.json` (bit-identical `x86_64` and `aarch64` digest `73e1989a55b14915…`, `256` C++-verified systems across all `16` barrier leaves, `128/128` weak/strict triangle pairs keeping exact thresholds with `0` closed, `28,288` homogeneous rows with no absolute term, and explicit strict-slack segment `A+`–`B'` surviving at `75/75` mixes with all `83` slacked rows—including `case.G2` and `case.I2`—strict simultaneously).
+3. Confirms the core conclusion: **making these rows as strict as their sources leaves the barrier of the LP relaxation at `115/137`, because one leaf keeps a strict segment up to it** (strictly about the LP relaxation, never `f(k, 7)`).
 
 ## Contents
 

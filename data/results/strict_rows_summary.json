@@ -1,0 +1,1923 @@
+{
+  "by_leaf": {
+    "S9_core/oI_ok_e1a0_000_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "2/3189",
+            "2/1063",
+            "0/1"
+          ],
+          "threshold": "892/1063",
+          "with_strict_rows": "892/1063"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "2/3189",
+            "2/1063",
+            "0/1"
+          ],
+          "threshold": "892/1063",
+          "with_strict_rows": "892/1063"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "2/3189",
+            "2/1063",
+            "0/1"
+          ],
+          "threshold": "892/1063",
+          "with_strict_rows": "892/1063"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "2/3189",
+            "2/1063",
+            "0/1"
+          ],
+          "threshold": "892/1063",
+          "with_strict_rows": "892/1063"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "2/3189",
+            "2/1063",
+            "0/1"
+          ],
+          "threshold": "892/1063",
+          "with_strict_rows": "892/1063"
+        }
+      }
+    },
+    "S9_core/oI_ok_e1a0_001_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      }
+    },
+    "S9_core/oI_ok_e1a0_010_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "6/31"
+          ],
+          "threshold": "26/31",
+          "with_strict_rows": "26/31"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "6/31"
+          ],
+          "threshold": "26/31",
+          "with_strict_rows": "26/31"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "6/31"
+          ],
+          "threshold": "26/31",
+          "with_strict_rows": "26/31"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "6/31"
+          ],
+          "threshold": "26/31",
+          "with_strict_rows": "26/31"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "6/31"
+          ],
+          "threshold": "26/31",
+          "with_strict_rows": "26/31"
+        }
+      }
+    },
+    "S9_core/oI_ok_e1a0_011_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      }
+    },
+    "S9_core/oI_ok_e1a0_100_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "2/1251",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "350/417",
+          "with_strict_rows": "350/417"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "2/1251",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "350/417",
+          "with_strict_rows": "350/417"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "2/1251",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "350/417",
+          "with_strict_rows": "350/417"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "2/1251",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "350/417",
+          "with_strict_rows": "350/417"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "2/1251",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "350/417",
+          "with_strict_rows": "350/417"
+        }
+      }
+    },
+    "S9_core/oI_ok_e1a0_101_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      }
+    },
+    "S9_core/oI_ok_e1a0_110_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "6/31"
+          ],
+          "threshold": "26/31",
+          "with_strict_rows": "26/31"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "6/31"
+          ],
+          "threshold": "26/31",
+          "with_strict_rows": "26/31"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "6/31"
+          ],
+          "threshold": "26/31",
+          "with_strict_rows": "26/31"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "6/31"
+          ],
+          "threshold": "26/31",
+          "with_strict_rows": "26/31"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "6/31"
+          ],
+          "threshold": "26/31",
+          "with_strict_rows": "26/31"
+        }
+      }
+    },
+    "S9_core/oI_ok_e1a0_111_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      }
+    },
+    "S9_core/oI_ok_e1a1_000_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      }
+    },
+    "S9_core/oI_ok_e1a1_001_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      }
+    },
+    "S9_core/oI_ok_e1a1_010_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      }
+    },
+    "S9_core/oI_ok_e1a1_011_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      }
+    },
+    "S9_core/oI_ok_e1a1_100_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      }
+    },
+    "S9_core/oI_ok_e1a1_101_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      }
+    },
+    "S9_core/oI_ok_e1a1_110_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      }
+    },
+    "S9_core/oI_ok_e1a1_111_11_3e1_3e2": {
+      "alone": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "hi": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      },
+      "off": {
+        "generator rows": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        },
+        "with the rows of F, C E G I empty": {
+          "sigma_omega_rest": [
+            "0/1",
+            "0/1",
+            "0/1"
+          ],
+          "threshold": "115/137",
+          "with_strict_rows": "115/137"
+        }
+      }
+    }
+  },
+  "c02": {
+    "A'": {
+      "B C E": null,
+      "B C F": null,
+      "B C G": [
+        90,
+        100,
+        100,
+        100
+      ],
+      "B E I": [
+        80,
+        100,
+        100,
+        100
+      ]
+    },
+    "A+": {
+      "B C E": null,
+      "B C F": null,
+      "B C G": null,
+      "B E I": null
+    },
+    "B'": {
+      "B C E": [
+        92,
+        115,
+        115,
+        115
+      ],
+      "B C F": null,
+      "B C G": [
+        92,
+        115,
+        115,
+        115
+      ],
+      "B E I": [
+        92,
+        115,
+        115,
+        115
+      ]
+    }
+  },
+  "certificates": {
+    "strict_certs.dat": 256
+  },
+  "checks": {
+    "C02_fits_exactly_where_a_triangle_row_has_no_slack": true,
+    "controls_rejected": true,
+    "every_leaf_is_at_the_barrier_as_shipped": true,
+    "every_system_audited": true,
+    "law.a_threshold_is_kept_exactly_or_the_system_closes": true,
+    "law.mixes_stay_strict": true,
+    "law.no_row_has_an_absolute_term": true,
+    "law.only_the_two_triangle_rows_become_strict": true,
+    "more_rows_never_raise_a_threshold": true,
+    "reach.every_other_row_has_a_reason_to_be_weak": true,
+    "reach.every_row_with_slack_can_be_strict_at_once": true,
+    "triangle_rows_are_exact_on_the_window": true,
+    "witness.A+_holds_strictly": true,
+    "witness.B'_holds_relaxed": true,
+    "witness.every_mix_accepted": true,
+    "witness.no_absolute_terms": true
+  },
+  "faults": {},
+  "feasible_means": "A feasible verdict shows only that these rows cannot refute the leaf at that slope. It is never evidence that a counterexample family exists, and never a lower bound on f(k, 7).",
+  "files": {
+    "RESULTS.md": "02c27530a768a83e45b4b17b60a23fa5ceb02ad5b9bd4ae5d53f7947074a2686",
+    "strict_certs.dat": "f2ca3886d59a6c6863afd6e9727a366a015c75a81a5c65c6d844ebbd2d01bbc5",
+    "strict_table.json": "7f44d86f1f8673e299942a30b3cd4fab084ce5bf53a4c1a34696bca2832b015c"
+  },
+  "gains": [
+    [
+      "0/1",
+      "0/1",
+      "0/1",
+      108
+    ],
+    [
+      "0/1",
+      "0/1",
+      "6/31",
+      10
+    ],
+    [
+      "2/1251",
+      "0/1",
+      "0/1",
+      5
+    ],
+    [
+      "2/3189",
+      "2/1063",
+      "0/1",
+      5
+    ]
+  ],
+  "interval_witness": {
+    "A+": {
+      "K": 120,
+      "T": 100,
+      "point": {
+        "C": 5,
+        "Cp": 0,
+        "D": 1,
+        "Dp": 6,
+        "GI": 77,
+        "OGI": 0,
+        "R": 5,
+        "S": 5,
+        "U0": 0,
+        "U0F": 0,
+        "UG": 5,
+        "UGF": 0,
+        "UGI": 41,
+        "UGIF": 38,
+        "UI": 0,
+        "UIF": 0,
+        "V0": 5,
+        "V0F": 3,
+        "VG": 0,
+        "VGF": 0,
+        "VGI": 36,
+        "VGIF": 36,
+        "VI": 5,
+        "VIF": 5,
+        "X": 5,
+        "X0": 11,
+        "XG": 34,
+        "Y": 5,
+        "Y0": 16,
+        "YI": 29,
+        "Z0": 21,
+        "Z0F": 4,
+        "ZG": 4,
+        "ZGI": 0,
+        "ZI": 4,
+        "ZIF": 4,
+        "i": 10,
+        "j": 8,
+        "o": 44,
+        "p": 46,
+        "q": 30,
+        "w": 1
+      },
+      "slope": "5/6"
+    },
+    "A+_strict": [
+      true,
+      "ok"
+    ],
+    "B'_relaxed": [
+      true,
+      "ok"
+    ],
+    "configuration": {
+      "inside B u C u E": {
+        "D0F": "20/1",
+        "D0N": "10/1",
+        "UGIF": "38/1",
+        "UGIN": "3/1",
+        "UGN": "5/1",
+        "V0F": "3/1",
+        "V0N": "2/1",
+        "VGIF": "36/1",
+        "VIF": "5/1",
+        "X0F": "10/1",
+        "X0N": "1/1",
+        "XGN": "34/1",
+        "Y0N": "16/1",
+        "YIN": "29/1",
+        "Z0F": "4/1",
+        "Z0N": "17/1",
+        "ZGN": "4/1",
+        "ZIF": "4/1"
+      },
+      "outside": {
+        "F": "0/1",
+        "G I": "0/1",
+        "G only": "0/1",
+        "I only": "5/1"
+      }
+    },
+    "homogeneity": {
+      "distinct_rows": 140,
+      "rows": 140,
+      "systems": 1,
+      "violations": []
+    },
+    "rows": 140,
+    "sweep": {
+      "accepted": 75,
+      "refused": [],
+      "slopes": 75
+    },
+    "system": "S9_core/oI_ok_e1a0_011_11_3e1_3e2@gi.armhi.admno.gaphi!F-parts!ZGI=0!strict-triangles",
+    "triangle_slacks": {
+      "C02 on (B, C, G): h < y + c - P": [
+        "1/1",
+        "0/1"
+      ],
+      "C02 on (B, E, I): h' < x + c' - P": [
+        "1/1",
+        "0/1"
+      ]
+    },
+    "variables": 42
+  },
+  "keep_the_barrier": {
+    "arm |G I| <= Q, generator rows": [
+      "S9_core/oI_ok_e1a0_000_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_010_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_100_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_110_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_111_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_000_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_010_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_100_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_110_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_111_11_3e1_3e2"
+    ],
+    "arm |G I| <= Q, with the rows of F": [
+      "S9_core/oI_ok_e1a0_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_111_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_000_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_010_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_100_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_110_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_111_11_3e1_3e2"
+    ],
+    "arm |G I| <= Q, with the rows of F, C E G I empty": [
+      "S9_core/oI_ok_e1a0_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_111_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_000_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_010_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_100_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_110_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_111_11_3e1_3e2"
+    ],
+    "arm |G I| > Q, generator rows": [
+      "S9_core/oI_ok_e1a0_000_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_010_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_100_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_110_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_111_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_000_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_010_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_100_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_110_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_111_11_3e1_3e2"
+    ],
+    "arm |G I| > Q, with the rows of F": [
+      "S9_core/oI_ok_e1a0_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_111_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_000_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_010_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_100_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_110_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_111_11_3e1_3e2"
+    ],
+    "arm |G I| > Q, with the rows of F, C E G I empty": [
+      "S9_core/oI_ok_e1a0_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_111_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_000_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_010_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_100_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_110_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_111_11_3e1_3e2"
+    ],
+    "the leaf alone, generator rows": [
+      "S9_core/oI_ok_e1a0_000_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_010_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_100_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_110_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_111_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_000_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_010_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_100_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_110_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_111_11_3e1_3e2"
+    ],
+    "the leaf alone, with the rows of F": [
+      "S9_core/oI_ok_e1a0_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a0_111_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_000_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_001_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_010_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_011_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_100_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_101_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_110_11_3e1_3e2",
+      "S9_core/oI_ok_e1a1_111_11_3e1_3e2"
+    ]
+  },
+  "largest_threshold_with_strict_rows": "115/137",
+  "law": {
+    "close": 0,
+    "keep_the_threshold": 128,
+    "mixes": 256,
+    "mixes_that_fail": [],
+    "pairs": 128,
+    "pairs_with_other_changes": [],
+    "rows": 28288,
+    "rows_with_an_absolute_term": [],
+    "systems": 256
+  },
+  "negative_controls": {
+    "A' claimed to respect C02 on (B, C, G)": {
+      "rejected": true,
+      "why": "four blocks of [90, 100, 100, 100] points, T = 100"
+    },
+    "A' given as a strict point of the system with the strict rows": {
+      "rejected": true,
+      "why": "strict row 138 violated: value=0"
+    },
+    "B' claimed as a strict point": {
+      "rejected": true,
+      "why": "strict row 1 violated: value=0"
+    },
+    "a row with the absolute term 1 passed as a premise of the lemma": {
+      "rejected": true,
+      "why": "flagged: S9_core/oI_ok_e1a0_011_11_3e1_3e2: base.w>0"
+    },
+    "a third row made strict and passed as the strict form of C02": {
+      "rejected": true,
+      "why": "3 rows change, not 2"
+    },
+    "the claim for the strict system with A' as its strict point": {
+      "rejected": true,
+      "why": "strict point: strict row 138 violated: value=0"
+    },
+    "the lemma claimed for new rows, those of F in leaf e1a0_000": {
+      "rejected": true,
+      "why": "they are no strict forms of old rows, and they lower the threshold part of the way, from 115/137 to 892/1063"
+    },
+    "the reversed row h > y + c - P claimed to leave a point": {
+      "rejected": true,
+      "why": "closed at every slope, audit: excludes (Fraction(0, 1), False, Fraction(1, 1), False)"
+    },
+    "the strict rows claimed to lower the threshold to 47/56": {
+      "rejected": true,
+      "why": "threshold: the certificate starts at 115/137, the claim is 47/56"
+    },
+    "the strict system claimed to be closed at every slope": {
+      "rejected": true,
+      "why": "excludes (Fraction(115, 137), True, Fraction(1, 1), False)"
+    }
+  },
+  "reach": {
+    "A+_strict": true,
+    "B'_relaxed": true,
+    "mixes": 1000,
+    "mixes_strict": true,
+    "rows": 140,
+    "rows_without_slack_at_A+": [
+      [
+        "base.y<=x",
+        "order of the doubles"
+      ],
+      [
+        "base.c_ub",
+        "containment"
+      ],
+      [
+        "base.eG>=0",
+        "size of a part"
+      ],
+      [
+        "base.F_size",
+        "parts of an edge"
+      ],
+      [
+        "F.j_ub[e=1]",
+        "containment"
+      ],
+      [
+        "case.b1=0",
+        "boundary between two cases"
+      ],
+      [
+        "gi.U[>=]",
+        "half of an identity"
+      ],
+      [
+        "gi.U[<=]",
+        "half of an identity"
+      ],
+      [
+        "gi.V[>=]",
+        "half of an identity"
+      ],
+      [
+        "gi.V[<=]",
+        "half of an identity"
+      ],
+      [
+        "gi.Z[>=]",
+        "half of an identity"
+      ],
+      [
+        "gi.Z[<=]",
+        "half of an identity"
+      ],
+      [
+        "gi.X[>=]",
+        "half of an identity"
+      ],
+      [
+        "gi.X[<=]",
+        "half of an identity"
+      ],
+      [
+        "gi.Y[>=]",
+        "half of an identity"
+      ],
+      [
+        "gi.Y[<=]",
+        "half of an identity"
+      ],
+      [
+        "gi.h[>=]",
+        "half of an identity"
+      ],
+      [
+        "gi.h[<=]",
+        "half of an identity"
+      ],
+      [
+        "gi.h'[>=]",
+        "half of an identity"
+      ],
+      [
+        "gi.h'[<=]",
+        "half of an identity"
+      ],
+      [
+        "gi.c[>=]",
+        "half of an identity"
+      ],
+      [
+        "gi.c[<=]",
+        "half of an identity"
+      ],
+      [
+        "gi.c'[>=]",
+        "half of an identity"
+      ],
+      [
+        "gi.c'[<=]",
+        "half of an identity"
+      ],
+      [
+        "gi.a[>=]",
+        "half of an identity"
+      ],
+      [
+        "gi.a[<=]",
+        "half of an identity"
+      ],
+      [
+        "gi.a'[>=]",
+        "half of an identity"
+      ],
+      [
+        "gi.a'[<=]",
+        "half of an identity"
+      ],
+      [
+        "gi.g",
+        "containment"
+      ],
+      [
+        "gi.g'",
+        "containment"
+      ],
+      [
+        "derived_F1_containment",
+        "consequence of containments"
+      ],
+      [
+        "bgi.GI[>=]",
+        "half of an identity"
+      ],
+      [
+        "bgi.GI[<=]",
+        "half of an identity"
+      ],
+      [
+        "bgi.OGI<=eG",
+        "containment"
+      ],
+      [
+        "nonneg.Cp",
+        "sign of a size"
+      ],
+      [
+        "nonneg.OGI",
+        "sign of a size"
+      ],
+      [
+        "nonneg.U0",
+        "sign of a size"
+      ],
+      [
+        "nonneg.UI",
+        "sign of a size"
+      ],
+      [
+        "nonneg.VG",
+        "sign of a size"
+      ],
+      [
+        "nonneg.ZGI",
+        "sign of a size"
+      ],
+      [
+        "F.ZI: |ZI F| <= |ZI|",
+        "containment"
+      ],
+      [
+        "F.UI: |UI F| <= |UI|",
+        "containment"
+      ],
+      [
+        "F.U0: |U0 F| <= |U0|",
+        "containment"
+      ],
+      [
+        "F.VG: |VG F| <= |VG|",
+        "containment"
+      ],
+      [
+        "F.VI: |VI F| <= |VI|",
+        "containment"
+      ],
+      [
+        "F.VGI: |VGI F| <= |VGI|",
+        "containment"
+      ],
+      [
+        "F.sum: j[>=]",
+        "half of an identity"
+      ],
+      [
+        "F.sum: j[<=]",
+        "half of an identity"
+      ],
+      [
+        "F.sum: p - j[>=]",
+        "half of an identity"
+      ],
+      [
+        "F.sum: p - j[<=]",
+        "half of an identity"
+      ],
+      [
+        "F.sum: o[>=]",
+        "half of an identity"
+      ],
+      [
+        "F.sum: o[<=]",
+        "half of an identity"
+      ],
+      [
+        "nonneg.U0F",
+        "sign of a size"
+      ],
+      [
+        "nonneg.UGF",
+        "sign of a size"
+      ],
+      [
+        "nonneg.UIF",
+        "sign of a size"
+      ],
+      [
+        "nonneg.VGF",
+        "sign of a size"
+      ],
+      [
+        "seeding: ZGI = 0",
+        "choice of the two opening queries"
+      ]
+    ],
+    "strict_as_given": 20,
+    "strict_now": 83
+  },
+  "triangle_rows_exact_on_the_window": {
+    "(B, C, G): |B C| >= Q/2": true,
+    "(B, C, G): |B G| <= Q/2": true,
+    "(B, C, G): |C G| >= Q/2": true,
+    "(B, E, I): |B E| >= Q/2": true,
+    "(B, E, I): |B I| <= Q/2": true,
+    "(B, E, I): |E I| >= Q/2": true,
+    "P + f = Q": true
+  },
+  "verdict": "PASS"
+}

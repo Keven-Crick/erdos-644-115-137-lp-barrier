@@ -50,7 +50,7 @@
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\footnotesize\textit{An exact linear-programming barrier at 115/137}}
-\fancyhead[R]{\footnotesize v1.0.0 --- December 2026}
+\fancyhead[R]{\footnotesize v1.0.1 --- December 2026}
 \fancyfoot[C]{\footnotesize\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
 
@@ -76,16 +76,16 @@
 \vspace{3pt}
 {\small Independent Researcher \quad\textperiodcentered\quad \href{mailto:kevencrick@icloud.com}{kevencrick@icloud.com} \quad\textperiodcentered\quad ORCID \href{https://orcid.org/0009-0005-1705-5205}{0009-0005-1705-5205}\par}
 \vspace{3pt}
-{\small Version 1.0.0 \quad\textperiodcentered\quad December 23, 2026 \quad\textperiodcentered\quad License Apache-2.0\par}
+{\small Version 1.0.1 \quad\textperiodcentered\quad December 23, 2026 \quad\textperiodcentered\quad License Apache-2.0\par}
 \vspace{2pt}
-{\small DOI \code{10.5281/zenodo.25552998} \quad\textperiodcentered\quad Concept DOI \code{10.5281/zenodo.25552997}\par}
+{\small DOI \code{10.5281/zenodo.25560268} \quad\textperiodcentered\quad Concept DOI \code{10.5281/zenodo.25552997}\par}
 \end{center}
 \vspace{4pt}
 
 \begin{abstract}
 \noindent
 Upper bounds for Erd\H{o}s Problem~\#644 are proved by assuming that a counterexample exists, describing a few of its edges by the sizes of their common parts, and showing that the resulting linear inequalities contradict each other. We study one such system for the case of seven edges. It has 28 variables and 88 branches and depends on a slope $\alpha$, the size of a hypothetical transversal divided by the edge size. We prove that the system is infeasible in every branch when $\alpha\ge 115/137$, and feasible for every $\alpha$ in $[5/6,115/137)$. Infeasibility follows from one identity between five rows, and feasibility from two explicit points, so both parts can be checked by hand. We determine the set of limit points at the threshold and what a further inequality would have to gain to lower it. We then examine all tests that place two already constructed edges $G$ and $I$ in the same list of seven. An exhaustive enumeration shows that none of them moves the threshold, although the same inequalities force $G$ and $I$ to share about two thirds of their points at the previously known extreme point of slope $162/193$.
-\textbf{Scope.} The number $115/137$ is the exact sharpness barrier of a linear-programming relaxation of a local configuration system. It is not a statement about the combinatorial quantity $f(k,7)$ of the problem. A feasible point of the relaxation is not a hypergraph, and nothing here is a counterexample to, or a lower bound on, $f(k,7)$. All computations use exact rational arithmetic and gave identical output on two processor architectures.
+\textbf{Scope.} The number $115/137$ is the exact sharpness barrier of a linear-programming relaxation of a local configuration system. It is not a statement about the combinatorial quantity $f(k,7)$ of the problem. A feasible point of the relaxation is not a hypergraph, and nothing here is a counterexample to, or a lower bound on, $f(k,7)$. In Version~1.0.1 we record a scoping erratum: four rows per barrier leaf (two triangle inequalities and two pivot-case rows, out of 31 weak rows in the 302-row generator, none stricter than its source) were stated non-strictly where their source lemmas are strict; making these rows as strict as their sources leaves the barrier of the LP relaxation at $115/137$, because one leaf keeps a strict segment up to it. All computations use exact rational arithmetic and gave identical output on two processor architectures.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
@@ -219,7 +219,7 @@ because $L-2f=\dl$. The coefficients of $X$, $Y$ and $w$ in~\eqref{eq:farkas} ar
 
 In a solution, the left side of~\eqref{eq:farkas} is positive, since its terms are nonnegative and the last three are positive. Hence $115K>137T$, that is, $\alpha<115/137$.
 
-\emph{Feasibility.} Table~\ref{tab:points} gives a point $A$ with $(K,T)=(120,100)$ and a point $B$ with $(K,T)=(137,115)$. Both belong to the branch in which $s\ge Q/2$ is the only active term of~\eqref{eq:arm}, $s\ge y$, and $h,h'\le L-\dl$. Table~\ref{tab:slack} in Appendix~\ref{app:rows} evaluates every row of this branch. At $A$ all rows hold, and the strict ones hold strictly. At $B$ all rows hold if the strict signs are relaxed. Since the rows are homogeneous and linear, $aA+bB$ with $a>0$ and $b\ge0$ satisfies all rows, including the strict ones. Its slope $(100a+115b)/(120a+137b)$ takes every value in $[5/6,115/137)$.
+\emph{Feasibility.} Table~\ref{tab:points} gives a point $A$ with $(K,T)=(120,100)$ and a point $B$ with $(K,T)=(137,115)$. Both belong to the branch in which $s\ge Q/2$ is the only active term of~\eqref{eq:arm}, $s\ge y$, and $h,h'\le L-\dl$. Table~\ref{tab:slack} in Appendix~\ref{app:rows} evaluates every row of this branch as stated (non-strict on $D_1+C_1-J_1\ge0$ and $D_2+C_2-J_2\ge0$). At $A$ all stated rows hold, and the strict ones hold strictly. At $B$ all stated rows hold if the strict signs are relaxed. Since the rows are homogeneous and linear, $aA+bB$ with $a>0$ and $b\ge0$ satisfies all stated rows, including the strict ones, with slope $(100a+115b)/(120a+137b)$ covering $[5/6,115/137)$. As detailed in the Version~1.0.1 erratum (Section~\ref{sec:strict_erratum}), the segment $A$--$B$ attains equality on the two non-strict triangle rows and therefore establishes feasibility only for the stated non-strict row set; when those rows and all other rows with slack are made as strict as their source lemmas, the second solution family ($s=2L+2w$, Appendix~\ref{app:families}) and an explicit strict-slack segment $A^+$--$B'$ keep the LP-relaxation barrier unchanged at $115/137$.
 \end{proof}
 
 \begin{table}[t]
@@ -371,12 +371,12 @@ $B,C,E,G,I,F$ & 1 & $18+18$ & $1+1$ & $194,\ 201$ & $79,\ 86$\\
 Extend $\Sys(\alpha)$ by the condition that every cover for the anchor sets and block numbers in Table~\ref{tab:covers} has load greater than $T$, and by the rows for $F$ in Section~\ref{sec:wider}, including~\eqref{eq:missing}. The extended system is feasible for all $\alpha<115/137$ sufficiently close to $115/137$ and infeasible for $115/137\le\alpha<1$.
 \end{theorem}
 \begin{proof}
-Infeasibility is inherited from Theorem~\ref{thm:main}. For feasibility consider $v_t=B+tA$ with small $t>0$. It satisfies the rows of $\Sys$, and those for $F$ by Section~\ref{sec:wider}. Every region that is nonempty at $B$ is nonempty at $v_t$, so a cover at $v_t$ restricts to a cover at $B$. For a fixed pattern of menus, the least load is the value of a linear program that depends continuously on the region sizes. By Table~\ref{tab:covers}, its value at $B$ is at least $115+3/2$. There are finitely many patterns, so for small $t$ all loads at $v_t$ exceed the room $115+100t$. The slope of $v_t$ is less than $115/137$ and tends to it.
+Infeasibility is inherited from Theorem~\ref{thm:main}. For feasibility on the stated row set consider $v_t=B+tA$ with small $t>0$. It satisfies the stated rows of $\Sys$, and those for $F$ by Section~\ref{sec:wider} (Section~\ref{sec:strict_erratum} supplies the strict-row counterpart when the non-strict source rows are tightened). Every region that is nonempty at $B$ is nonempty at $v_t$, so a cover at $v_t$ restricts to a cover at $B$. For a fixed pattern of menus, the least load is the value of a linear program that depends continuously on the region sizes. By Table~\ref{tab:covers}, its value at $B$ is at least $115+3/2$. There are finitely many patterns, so for small $t$ all loads at $v_t$ exceed the room $115+100t$. The slope of $v_t$ is less than $115/137$ and tends to it.
 \end{proof}
 
 The numbers in Table~\ref{tab:covers} come from the exhaustive enumeration. The verifier of this release confirms the essential statement, that no load is $115$ or less, by a separate method in a different language. It searches through \emph{all} menu assignments, closed or not, and bounds the largest block from below by weighted averages of the blocks. For the first three rows of the table it also shows that the stated values cannot be undercut, and for the last row it recomputes them.
 
-The enumeration also evaluated all applicable covers at $A$ and at four points between $A$ and $B$, with slopes $1115/1337$, $215/257$, $47/56$ and $5755/6856$. No cover excludes any of these points. At the slopes $5/6$ and $1115/1337$ the traces of $F$ violate the second row in~\eqref{eq:missing}. For the test with six anchors, only the points of slope $215/257$ and above are therefore meaningful, which suffices for Theorem~\ref{thm:joint}.
+The enumeration also evaluated all applicable covers in the zero-query joint $(G,I)$ families of Table~\ref{tab:covers} at $A$ and at four points between $A$ and $B$, with slopes $1115/1337$, $215/257$, $47/56$ and $5755/6856$. No cover in those enumerated $(G,I)$ families excludes any of these points; outside those families, the strict triangle test on the triples $(B,C,G)$ and $(B,E,I)$ hits load exactly $T$ along the segment $A$--$B$, because $A$ and $B$ attain equality on the two non-strict triangle rows (Section~\ref{sec:strict_erratum}). At the slopes $5/6$ and $1115/1337$ the traces of $F$ violate the second row in~\eqref{eq:missing}. For the test with six anchors, only the points of slope $215/257$ and above are therefore meaningful, which suffices for Theorem~\ref{thm:joint}.
 
 Some tests succeed under the additional assumption that certain regions are empty. Such a test yields a conditional result: the total size of these regions is positive. For the parts of $F$, nine of 16 patterns at the extreme point of the next subsection give such rows. All nine are strictly positive on the whole box that contains the limit set, with values of at least $34$ units, so none of them can lower the threshold alone.
 
@@ -438,9 +438,24 @@ $\Sys(\alpha)$ is a part of a larger system, which has further variables for a t
 \end{equation}
 The left and right sides are $49,49$ and $12,18$ at $B$, so $B$ satisfies both rows. At $A$ they are $42,46$ and $16,10$, so $A$ violates the second row. On the segment between the points the second row holds exactly for slopes of at least $215/257$. With both rows added, the leaf is therefore still feasible on $[215/257,115/137)$, and its threshold is unchanged. Other valid rows may be missing as well. Our results are about the rows that are listed, not about all conditions that a counterexample must satisfy.
 
+
+\subsection{Erratum (v1.0.1): strict source rows and preservation of the barrier}\label{sec:strict_erratum}
+
+A post-release audit of the 302-row generator against its source lemmas found 31 rows stated non-strictly where their source lemma is strict (3 triangle rows, 18 pivot-type rows, 6 negated cover or query fits, and 4 negated weak claims) and zero rows stricter than their source; every mismatch is therefore on the safe side, and every validly closed branch stays closed. Inside each of the 16 barrier leaves, exactly four rows are affected: the two triangle inequalities $h\le y+c-P$ and $h'\le x+c'-P$ (in the variables of Appendix~\ref{app:rows}, $D_1+C_1-J_1\ge0$ and $D_2+C_2-J_2\ge0$) and the two pivot-case rows $\abs{C\cap G}+b_I\ge Q$ and $\abs{E\cap I}+b_G\ge Q$.
+
+Because the points $A$ and $B$ of Table~\ref{tab:points} and the first family ($s=Q$) of Appendix~\ref{app:families} attain equality on both triangle rows ($D_1+C_1-J_1=D_2+C_2-J_2=0$), those witnesses establish feasibility only for the non-strict rows as stated in Version~1.0.0, not under the strict triangle lemma (where a block of load exactly $T$ refutes the configuration). By contrast, the second family ($s=2L+2w$) has strict slack $w>0$ in both triangle rows.
+
+To test the effect of tightening these rows across the full barrier population, a fifth dual-architecture verified computation (\code{strict\_rows}, digest \code{73e1989a55b14915}, identical on x86\_64 and aarch64, with all 10 negative controls rejected) audited all 256 systems arising from the 16 barrier leaves in 128 weak/strict pairs (with the two triangle rows made strict for $(B,C,G)$ and $(B,E,I)$) and independently checked all 256 certificates with the C++20 verifier:
+\begin{enumerate}[leftmargin=*,itemsep=2pt,topsep=3pt]
+\item \emph{Zero leaves close under strict triangle rows.} In every one of the 128 weak/strict pairs, the strict form keeps the threshold exactly (0 systems close): under the generator's rows, all 16 barrier leaves keep $115/137$ (alone and in both arms); with the rows of $F$, the same 12 leaves keep $115/137$ while the other 4 keep their already-lower thresholds ($892/1063$, $26/31$, $350/417$, $26/31$).
+\item \emph{No-partial-drop law.} None of the 28,288 rows across the 256 systems contains an absolute term. Consequently, mixing a strict point with any feasible point preserves strictness (all 256 tested mixes stay strict), so tightening weak rows to strict either preserves a leaf's threshold exactly or closes the leaf outright; the LP-relaxation barrier can move only if every barrier leaf closes.
+\item \emph{Strict segment up to $115/137$.} On the barrier leaf \code{S9\_core/oI\_ok\_e1a0\_011\_11\_3e1\_3e2} (140 rows, 42 variables, including the joint $(G,I)$ rows and the rows of $F$), an explicit rational witness $A^+$ at slope $5/6$ ($K=120, T=100$) has strict slack $1$ in both triangle rows and slacks $8$ and $3$ in the two pivot-case rows $\abs{C\cap G}+b_I\ge Q$ and $\abs{E\cap I}+b_G\ge Q$, while $B'$ satisfies every relaxed row (forcing $(\sigma,\omega)=(0,0)$ at $115/137$). All 75 tested coprime-slope mixes on $[5/6,115/137)$ are accepted, and the segment survives even when all 83 rows with positive slack at $A^+$---including both triangle rows and both pivot-case rows---are made strict simultaneously.
+\end{enumerate}
+Making these rows as strict as their sources therefore leaves the barrier of the LP relaxation at $115/137$, because one leaf keeps a strict segment up to it. As throughout the paper, this is strictly a statement about the linear-programming relaxation and not about $f(k,7)$.
+
 \section{Verification}\label{sec:verification}
 
-The four programs were run on an x86\_64 and an aarch64 machine, and all outputs agree byte for byte (Table~\ref{tab:runs}). The C++ programs were also built with sanitizers for undefined behaviour and memory errors and printed the same output; on one aarch64 machine the memory sanitizer could not start for the solver and generator checks because of its address-space layout. For publication we removed internal labels from comments and strings and renamed a few identifiers. The published sources were then run again on both architectures. The barrier computation reproduces the original digest exactly; for the others the receipts list original and new digests side by side.
+The four Version~1.0.0 programs and the Version~1.0.1 strict-rows audit (\code{strict\_rows}) were each run on an x86\_64 and an aarch64 machine, and all outputs agree byte for byte across architectures (Table~\ref{tab:runs}). The C++ programs were also built with sanitizers for undefined behaviour and memory errors and printed the same output; on one aarch64 machine the memory sanitizer could not start for the solver and generator checks because of its address-space layout. For publication we removed internal labels from comments and strings and renamed a few identifiers. The published sources were then run again on both architectures. The barrier computation reproduces the original digest exactly; for the others the receipts list original and new digests side by side.
 
 \begin{table}[t]
 \centering\small
@@ -453,6 +468,7 @@ Program & Main output & Controls & Digest\\
 \code{system} & 109,375 rows compared & 25 & \code{9a1333c062fb2ac5}\\
 \code{barrier} & 7,371 systems at 81 slopes & 23 & \code{9598a4ad10757a2f}\\
 \code{gi_covers} & 392,531 covers & 18 & \code{62d5afb988e58026}\\
+\code{strict\_rows} & 256 systems (128 pairs, 28,288 rows, 83 strict at $A^+$) & 10 & \code{73e1989a55b14915}\\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -463,7 +479,7 @@ The script \code{repro/verify_all.py} needs only the Python standard library. It
 \item it checks all 7,128 certificates and solutions of the threshold computation against the rows, and all 2,846 corpus certificates;
 \item it evaluates $A$ and $B$ on the larger leaf and the two families of Appendix~\ref{app:families} on their branches;
 \item it repeats the search for covers at $B$ and the optimum in Proposition~\ref{prop:two};
-\item it compares the quoted numbers with the result files, and it damages copies of the package in 21 ways and requires that each copy is rejected for the expected reason.
+\item it compares the quoted numbers with the result files, verifies the Version~1.0.1 dual-architecture \code{strict\_rows} summary and receipts, and damages copies of the package in 22 ways, requiring that each copy is rejected for the expected reason.
 \end{itemize}
 Only the exact ranges in Theorem~\ref{thm:limit} are recomputed with the solver itself. No part of this release has been checked by a proof assistant.
 
@@ -481,7 +497,7 @@ What would be needed for progress can be stated precisely. A new condition has t
 
 \section*{Data and code availability}
 
-All sources, results, certificates and receipts are in version 1.0.0 of the repository
+All sources, results, certificates and receipts are in version 1.0.1 of the repository
 \begin{center}
 \url{https://github.com/Keven-Crick/erdos-644-115-137-lp-barrier}
 \end{center}
@@ -555,7 +571,7 @@ Family with $s>Q$ & $0$ & $w$ & $L+w$ & $2L+2w$\\
 \end{center}
 
 \noindent
-On each family every row becomes a linear form in $K$ and $T$, so it is enough to evaluate it at the two ends of the interval. At $(6,5)$ all rows of the respective branch hold strictly where required, and at $(137,115)$ they hold with relaxed signs. Hence both families are solutions for every slope in $[5/6,115/137)$. In both cases $2L-\dl=Q$ explains why the families lie on the two sides of $s=Q$ and why a restriction of $s$ to one side does not lower the threshold.
+On each family every row becomes a linear form in $K$ and $T$, so it is enough to evaluate it at the two ends of the interval. At $(6,5)$ all rows of the respective branch hold strictly where required, and at $(137,115)$ they hold with relaxed signs. Hence both families are solutions of the stated non-strict row set for every slope in $[5/6,115/137)$; under strict triangle rows ($D_1+C_1-J_1>0$, $D_2+C_2-J_2>0$), the first family ($s=Q$, $D_1=D_2=0$) is excluded while the second family ($s=2L+2w$, $D_1=D_2=w>0$) survives (Section~\ref{sec:strict_erratum}). In both cases $2L-\dl=Q$ explains why the families lie on the two sides of $s=Q$ and why a restriction of $s$ to one side does not lower the threshold.
 
 {\small
 \bibliographystyle{plainnat}

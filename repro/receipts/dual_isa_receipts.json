@@ -328,5 +328,33 @@
     }
    ]
   }
+ },
+ "version": "1.0.1",
+ "doi": "10.5281/zenodo.25560268",
+ "concept_doi": "10.5281/zenodo.25552997",
+ "strict_rows_erratum": {
+  "package": "strict_rows_erratum",
+  "executed_digest": "73e1989a55b14915a3837ac2901132140ef00b034c231768cc290ae239e0ceed",
+  "executed_runs": [
+   {
+    "isa": "x86_64",
+    "verdict": "PASS",
+    "digest": "73e1989a55b14915a3837ac2901132140ef00b034c231768cc290ae239e0ceed",
+    "wall_s": 66.424,
+    "result_file_sha256": "cf09fd4a1855035b5e471c0c7b7377aa7aa5272ed5919054720e98d5eb94e38b",
+    "cpp_verified": 256
+   },
+   {
+    "isa": "aarch64",
+    "verdict": "PASS",
+    "digest": "73e1989a55b14915a3837ac2901132140ef00b034c231768cc290ae239e0ceed",
+    "wall_s": 37.597,
+    "result_file_sha256": "3df32661c2c276ec1243699b1a0dc609f0ca670ca6f7d731447bc3e340260f8e",
+    "cpp_verified": 256
+   }
+  ],
+  "distributed_summary": "data/results/strict_rows_summary.json",
+  "distributed_summary_sha256": "f0aff066db6a7027416fccc3027505c0368be20cccebfca4f3b6ebe1bafeca9d",
+  "note": "Result files on x86_64 and aarch64 differed only in isa and wall_s, producing bit-identical summary_sha256 73e1989a55b14915...; one internal design label inside rows_without_slack_at_A+ was renamed in the distributed summary copy."
  }
 }
