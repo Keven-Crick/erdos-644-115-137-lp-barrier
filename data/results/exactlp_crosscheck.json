@@ -1,0 +1,9 @@
+{
+  "anchor_certs_verified": 2846,
+  "anchor_groups": 20,
+  "roundtrip_certs_verified": 2846,
+  "roundtrip_byte_equal": true,
+  "solver_certs_verified": 24,
+  "cpp_negative_controls_rejected": 12,
+  "verdict": "PASS"
+}

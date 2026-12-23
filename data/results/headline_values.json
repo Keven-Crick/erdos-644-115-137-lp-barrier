@@ -1,0 +1,532 @@
+{
+ "schema": "headline-values/1",
+ "note": "value is read from file at the RFC 6901 pointer (its length where measure is length); in_paper is the text in paper/main.tex that states it. All values concern a linear relaxation, not f(k,7).",
+ "entries": [
+  {
+   "id": "threshold",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/alpha_star",
+   "value": "115/137",
+   "in_paper": "\\alpha<115/137"
+  },
+  {
+   "id": "interval_start",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/interval/0",
+   "value": "5/6",
+   "in_paper": "[5/6,115/137)"
+  },
+  {
+   "id": "branches",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/branches",
+   "value": 88,
+   "in_paper": "28 variables and 88 branches"
+  },
+  {
+   "id": "variables",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/variables",
+   "value": 28,
+   "in_paper": "28 variables and 88 branches"
+  },
+  {
+   "id": "common_rows",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/common_rows",
+   "value": 82,
+   "in_paper": "82 common rows"
+  },
+  {
+   "id": "identity_K",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/every_slope/at_and_above/sum_of_rows/K",
+   "value": 230,
+   "in_paper": "230K-274T"
+  },
+  {
+   "id": "identity_T",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/every_slope/at_and_above/sum_of_rows/T",
+   "value": -274,
+   "in_paper": "230K-274T"
+  },
+  {
+   "id": "weight_order",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/every_slope/at_and_above/weights/0/2",
+   "value": 5,
+   "in_paper": "5(X-Y)"
+  },
+  {
+   "id": "weight_box",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/every_slope/at_and_above/weights/2/2",
+   "value": 10,
+   "in_paper": "10(\\JM-2X-Y)"
+  },
+  {
+   "id": "weight_w",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/every_slope/at_and_above/weights/1/2",
+   "value": 36,
+   "in_paper": "+36w"
+  },
+  {
+   "id": "weight_closing_1",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/every_slope/at_and_above/weights/3/2",
+   "value": 3,
+   "in_paper": "+3\\bigl(3\\eps_1"
+  },
+  {
+   "id": "weight_closing_2",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/every_slope/at_and_above/weights/4/2",
+   "value": 3,
+   "in_paper": "+3\\bigl(3\\eps_2"
+  },
+  {
+   "id": "slopes",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/slopes_decided",
+   "value": 81,
+   "in_paper": "81 slopes"
+  },
+  {
+   "id": "fractions",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/sweep/slopes",
+   "value": 76,
+   "in_paper": "all 76 fractions"
+  },
+  {
+   "id": "kmax",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/sweep/kmax",
+   "value": 200,
+   "in_paper": "K\\le200"
+  },
+  {
+   "id": "systems",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/systems_decided",
+   "value": 7371,
+   "in_paper": "7,371 decided systems"
+  },
+  {
+   "id": "refutations",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/files/barrier_certs.dat/certificates",
+   "value": 6968,
+   "in_paper": "6,968 are infeasible"
+  },
+  {
+   "id": "still_infeasible",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/strict_signs_at_115_137/branches_infeasible_even_when_relaxed",
+   "value": 86,
+   "in_paper": "other 86 remain infeasible"
+  },
+  {
+   "id": "two_branches",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/strict_signs_at_115_137/feasible_when_all_relaxed",
+   "measure": "length",
+   "value": 2,
+   "in_paper": "exactly two of the 88 branches"
+  },
+  {
+   "id": "rows_compared_encodings",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/rows_vs_generator/compared",
+   "value": 44,
+   "in_paper": "The 44 rows"
+  },
+  {
+   "id": "limit_X",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/ranges/X/max",
+   "value": "4/1",
+   "in_paper": "X=Y=4"
+  },
+  {
+   "id": "limit_R_max",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/ranges/R/max",
+   "value": "3/1",
+   "in_paper": "R=S\\in[0,3]"
+  },
+  {
+   "id": "limit_h_min",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/ranges/h/min",
+   "value": "32/1",
+   "in_paper": "h,h'\\in[32,35]"
+  },
+  {
+   "id": "limit_h_max",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/ranges/h/max",
+   "value": "35/1",
+   "in_paper": "h,h'\\in[32,35]"
+  },
+  {
+   "id": "limit_s_min",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/ranges/s = |G n I|/min",
+   "value": "92/1",
+   "in_paper": "s\\in[92,101]"
+  },
+  {
+   "id": "limit_s_max",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/ranges/s = |G n I|/max",
+   "value": "101/1",
+   "in_paper": "s\\in[92,101]"
+  },
+  {
+   "id": "Q_at_threshold",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/Q",
+   "value": 93,
+   "in_paper": "Q=93"
+  },
+  {
+   "id": "gain_sum_min",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/triple_row_slack/sigma_bound/min",
+   "value": "13/1",
+   "in_paper": ">0$ & 13 & 19"
+  },
+  {
+   "id": "gain_sum",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/triple_row_slack/sigma_bound/max",
+   "value": "19/1",
+   "in_paper": "$19/137$ of an edge"
+  },
+  {
+   "id": "gain_h_min",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/triple_row_slack/gap: (L - dl) - h/min",
+   "value": "9/1",
+   "in_paper": "& 9 & 12"
+  },
+  {
+   "id": "gain_h",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/triple_row_slack/gap: (L - dl) - h/max",
+   "value": "12/1",
+   "in_paper": "$12/137$ of an edge"
+  },
+  {
+   "id": "slack_arm_min",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/triple_row_slack/arm (s active)/min",
+   "value": "44/1",
+   "in_paper": "& 44 & 59"
+  },
+  {
+   "id": "slack_arm_max",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/triple_row_slack/arm (s active)/max",
+   "value": "59/1",
+   "in_paper": "& 44 & 59"
+  },
+  {
+   "id": "slack_sy_min",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/triple_row_slack/gap: s - y/min",
+   "value": "39/1",
+   "in_paper": "& 39 & 48"
+  },
+  {
+   "id": "slack_sy_max",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/triple_row_slack/gap: s - y/max",
+   "value": "48/1",
+   "in_paper": "& 39 & 48"
+  },
+  {
+   "id": "slack_K_min",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/triple_row_slack/K - s/min",
+   "value": "36/1",
+   "in_paper": "& 36 & 45"
+  },
+  {
+   "id": "slack_K_max",
+   "file": "data/results/barrier_summary.json",
+   "pointer": "/obstruction/triple_row_slack/K - s/max",
+   "value": "45/1",
+   "in_paper": "& 36 & 45"
+  },
+  {
+   "id": "covers",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/grand_covers_verified",
+   "value": 392531,
+   "in_paper": "392,531 covers"
+  },
+  {
+   "id": "pairs",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/grand_pairs_checked",
+   "value": 6667144,
+   "in_paper": "6,667,144 hitting pairs"
+  },
+  {
+   "id": "covers_two",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/tests/T5_2_BCEGI_zgi0/unique_covers_enumerated",
+   "value": 480,
+   "in_paper": "& 480 & 36"
+  },
+  {
+   "id": "covers_BCGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/tests/T4_3_BCGI_zgi0/unique_covers_enumerated",
+   "value": 1936,
+   "in_paper": "1,936 & 1,041"
+  },
+  {
+   "id": "covers_BEGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/tests/T4_3_BEGI_zgi0/unique_covers_enumerated",
+   "value": 1936,
+   "in_paper": "1,936 & 1,041"
+  },
+  {
+   "id": "covers_CEGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/tests/T4_3_CEGI_zgi0/unique_covers_enumerated",
+   "value": 364196,
+   "in_paper": "364,196 & 209,536"
+  },
+  {
+   "id": "covers_BGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/bgi_good_triple_4block/covers_enumerated_mod_S4",
+   "value": 15889,
+   "in_paper": "15,889 & 15,889"
+  },
+  {
+   "id": "applicable_two",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/points_ab_segment_filter/per_test_summary/T5_2_BCEGI_zgi0/realizable_covers_checked",
+   "value": 36,
+   "in_paper": "& 480 & 36"
+  },
+  {
+   "id": "applicable_BCGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/points_ab_segment_filter/per_test_summary/T4_3_BCGI_zgi0/realizable_covers_checked",
+   "value": 1041,
+   "in_paper": "1,936 & 1,041"
+  },
+  {
+   "id": "applicable_CEGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/points_ab_segment_filter/per_test_summary/T4_3_CEGI_zgi0/realizable_covers_checked",
+   "value": 209536,
+   "in_paper": "364,196 & 209,536"
+  },
+  {
+   "id": "excess_two",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/points_ab_segment_filter/per_test_summary/T5_2_BCEGI_zgi0/min_slack_B_realizable",
+   "value": "23",
+   "in_paper": "$138$ & $23$"
+  },
+  {
+   "id": "excess_BCGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/points_ab_segment_filter/per_test_summary/T4_3_BCGI_zgi0/min_slack_B_realizable",
+   "value": "3/2",
+   "in_paper": "$233/2$ & $3/2$"
+  },
+  {
+   "id": "excess_BEGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/points_ab_segment_filter/per_test_summary/T4_3_BEGI_zgi0/min_slack_B_realizable",
+   "value": "3/2",
+   "in_paper": "$233/2$ & $3/2$"
+  },
+  {
+   "id": "excess_CEGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/points_ab_segment_filter/per_test_summary/T4_3_CEGI_zgi0/min_slack_B_realizable",
+   "value": "17",
+   "in_paper": "$132$ & $17$"
+  },
+  {
+   "id": "excess_BGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/points_ab_segment_filter/per_test_summary/T3_4_BGI_good_triple/min_slack_B_realizable",
+   "value": "39/8",
+   "in_paper": "$959/8$ & $39/8$"
+  },
+  {
+   "id": "excess_six_low",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/points_ab_segment_filter/per_test_summary/T6_1_BCEGIF_zgi0_minF/min_slack_B_realizable",
+   "value": "79",
+   "in_paper": "$79,\\ 86$"
+  },
+  {
+   "id": "excess_six_high",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/points_ab_segment_filter/per_test_summary/T6_1_BCEGIF_zgi0_maxF/min_slack_B_realizable",
+   "value": "86",
+   "in_paper": "$79,\\ 86$"
+  },
+  {
+   "id": "forced_intersection",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/forcing_audit_193_162/GI_lb",
+   "value": "907/7",
+   "in_paper": "\\ge 907/7$"
+  },
+  {
+   "id": "forced_UGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/forcing_audit_193_162/UGI_lb",
+   "value": "1360/21",
+   "in_paper": "$1360/21=\\abs{U\\cap I}$"
+  },
+  {
+   "id": "forced_VGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/forcing_audit_193_162/VGI_lb",
+   "value": "1361/21",
+   "in_paper": "$1361/21=\\abs{V\\cap G}$"
+  },
+  {
+   "id": "corner_total",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/t5_death_proof_193_162/live_total",
+   "value": "2031/7",
+   "in_paper": "2031/7+345/7"
+  },
+  {
+   "id": "corner_inner",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/t5_death_proof_193_162/min_internal_cut_cost",
+   "value": "345/7",
+   "in_paper": "2031/7+345/7"
+  },
+  {
+   "id": "corner_bound",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/t5_death_proof_193_162/structural_lower_bound",
+   "value": "1188/7",
+   "in_paper": "1188/7>162"
+  },
+  {
+   "id": "corner_optimum",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/t5_death_proof_193_162/exhaustive_min_max_load",
+   "value": "4082/21",
+   "in_paper": "4082/21\\approx194.4"
+  },
+  {
+   "id": "corner_BCGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/tests/T4_3_BCGI_zgi0/best_realizable_193_162_egi0",
+   "value": "3446/21",
+   "in_paper": "$3446/21$"
+  },
+  {
+   "id": "corner_BEGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/tests/T4_3_BEGI_zgi0/best_realizable_193_162_egi0",
+   "value": "6893/42",
+   "in_paper": "$6893/42$"
+  },
+  {
+   "id": "corner_CEGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/tests/T4_3_CEGI_zgi0/best_realizable_193_162_egi0",
+   "value": "2603/14",
+   "in_paper": "$2603/14$"
+  },
+  {
+   "id": "corner_BGI",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/bgi_good_triple_4block/at_193_162_egi0/exhaustive_min_max_load",
+   "value": "1351/8",
+   "in_paper": "$1351/8$"
+  },
+  {
+   "id": "conditional_rows",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/t6_positivity_rows_audit/forced_corner_16_excluding_rows",
+   "value": 9,
+   "in_paper": "nine of 16 patterns"
+  },
+  {
+   "id": "conditional_least",
+   "file": "data/results/gi_covers_summary.json",
+   "pointer": "/t6_positivity_rows_audit/forced_corner_16_table/0/box_system_minmax/0",
+   "value": "34",
+   "in_paper": "at least $34$ units"
+  },
+  {
+   "id": "corpus",
+   "file": "data/results/system_report.json",
+   "pointer": "/certificates",
+   "value": 2846,
+   "in_paper": "2,846 certificates"
+  },
+  {
+   "id": "rows_compared",
+   "file": "data/results/system_report.json",
+   "pointer": "/rows_compared",
+   "value": 109375,
+   "in_paper": "109,375 rows"
+  },
+  {
+   "id": "solver_tests",
+   "file": "data/results/exactlp_report.json",
+   "pointer": "/solver_tests_total",
+   "value": 48,
+   "in_paper": "48 test systems"
+  },
+  {
+   "id": "leaf_rows",
+   "file": "src/barrier/points_ab.json",
+   "pointer": "/leaf_shape/rows",
+   "value": 109,
+   "in_paper": "all 109 rows"
+  },
+  {
+   "id": "digest_exactlp",
+   "file": "repro/receipts/dual_isa_receipts.json",
+   "pointer": "/computations/exactlp/executed_digest",
+   "value": "435423262eab5c660fd4a77176daa972e002a9a1e8960840d63dd38d070b4c20",
+   "in_paper": "435423262eab5c66"
+  },
+  {
+   "id": "digest_system",
+   "file": "repro/receipts/dual_isa_receipts.json",
+   "pointer": "/computations/system/executed_digest",
+   "value": "9a1333c062fb2ac5337fee196b3ea4d739db5ab1597331702d0d378560a46ef9",
+   "in_paper": "9a1333c062fb2ac5"
+  },
+  {
+   "id": "digest_barrier",
+   "file": "repro/receipts/dual_isa_receipts.json",
+   "pointer": "/computations/barrier/executed_digest",
+   "value": "9598a4ad10757a2f716dff92a34296f54c83338cc5ae08f9b65294ff5d9a6549",
+   "in_paper": "9598a4ad10757a2f"
+  },
+  {
+   "id": "digest_gi_covers",
+   "file": "repro/receipts/dual_isa_receipts.json",
+   "pointer": "/computations/gi_covers/executed_digest",
+   "value": "62d5afb988e5802615ba3747dcaaf4a189317b3e3ed19a2ff76f65593beb15dd",
+   "in_paper": "62d5afb988e58026"
+  }
+ ]
+}

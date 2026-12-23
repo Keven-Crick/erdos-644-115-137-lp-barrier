@@ -1,0 +1,90 @@
+{
+  "anchor_certs_verified": 2846,
+  "anchor_groups": 20,
+  "anchor_sha256": "0ba87e70af3bbd1e1521d051cbe56baaf5f31903671e29b7fbce9eb821b949a8",
+  "determinism_var_order_ok": true,
+  "negative_controls": [
+    {
+      "detail": "negative weight w[2]",
+      "id": "NC01_flip_weight_sign",
+      "status": "rejected"
+    },
+    {
+      "detail": "negative combined column p",
+      "id": "NC02_zero_needed_row",
+      "status": "rejected"
+    },
+    {
+      "detail": "no strict contradiction (H_sum == 0 and Z_sum == 0)",
+      "id": "NC03_clear_strict_flag",
+      "status": "rejected"
+    },
+    {
+      "detail": "invalid strict flag at row 0",
+      "id": "NC04_invalid_strict_flag",
+      "status": "rejected"
+    },
+    {
+      "detail": "solver=FEASIBLE, forged_cert_err=negative combined column y",
+      "id": "NC05_claim_infeasible_on_feasible_system",
+      "status": "rejected"
+    },
+    {
+      "detail": "negative combined column H",
+      "id": "NC06_corrupt_one_coefficient",
+      "status": "rejected"
+    },
+    {
+      "detail": "mem=row width mismatch at row 0; file=bad R line at CERT 0 row 0 line 5",
+      "id": "NC07_truncate_row",
+      "status": "rejected"
+    },
+    {
+      "detail": "mem=duplicate column name 'x'; file=duplicate or empty column name at CERT 0",
+      "id": "NC08_duplicate_column_name",
+      "status": "rejected"
+    },
+    {
+      "detail": "column 0 must be H",
+      "id": "NC09_col0_not_H",
+      "status": "rejected"
+    },
+    {
+      "detail": "cert_err=no strict contradiction (H_sum == 0 and Z_sum == 0); solver=FEASIBLE {'x': '7/1'}",
+      "id": "NC10_nonstrict_equality_boundary",
+      "status": "rejected"
+    },
+    {
+      "detail": "strict row 0 violated: value=0",
+      "id": "NC11_boundary_witness_violates_strict",
+      "status": "rejected"
+    },
+    {
+      "detail": "TypeError on float coeff & const",
+      "id": "NC12_float_input_rejected",
+      "status": "rejected"
+    },
+    {
+      "detail": "ValueError on undeclared, H, duplicate",
+      "id": "NC13_invalid_vars_rejected",
+      "status": "rejected"
+    },
+    {
+      "detail": "ValueError on count/header/row_den",
+      "id": "NC14_malformed_certs_v1_files",
+      "status": "rejected"
+    }
+  ],
+  "negative_controls_rejected": 14,
+  "negative_controls_total": 14,
+  "roundtrip_byte_identical": true,
+  "roundtrip_sha256": "0ba87e70af3bbd1e1521d051cbe56baaf5f31903671e29b7fbce9eb821b949a8",
+  "solver_certs_emitted": 24,
+  "solver_certs_sha256": "172af6e363fdfd35227e7d528a6900e87fa141d0fe4137736d69a7c509e685f6",
+  "solver_tests_feasible": 24,
+  "solver_tests_infeasible": 24,
+  "solver_tests_rational_den_gt1": 12,
+  "solver_tests_total": 48,
+  "test_records_sha256": "7134821d0b2307dd0a99b00777fdd75784e81a297cb8f1d46ec10c7e6847c253",
+  "verdict": "PASS"
+}

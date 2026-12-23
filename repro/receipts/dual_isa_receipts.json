@@ -1,0 +1,332 @@
+{
+ "schema": "dual-isa-receipts/1",
+ "description": "Every computation was run on x86_64 and aarch64 before publication (executed_runs). For publication, internal labels were removed from comments and strings and some identifiers were renamed. The published sources were then run again on both architectures (published_source_runs).",
+ "how_to_read": {
+  "executed_digest": "digest reported by both original runs",
+  "published_digest": "SHA-256 of the canonical JSON object output_sha256; recomputed by repro/verify_all.py from the shipped files",
+  "barrier": "the published source reproduces the executed digest exactly",
+  "exactlp, system": "the executed digest is recomputed from digest_payload and the shipped report; outputs differ from the original ones only in renamed labels and in hashes of texts that contain them",
+  "gi_covers": "the executed digest also covers renamed labels and is quoted, not recomputed; after renaming the labels in the original output it equals the shipped output",
+  "structure_sha256": "hash of the code without comments and with blank string literals, equal for the executed source (after the renames) and the published one"
+ },
+ "structure_python": [
+  3,
+  12
+ ],
+ "sources": {
+  "src/exactlp/exact_lp.py": {
+   "executed_sha256": "3b58540124628286f57ea8f14e4795ba95dd90e9b64acdd2189173d7d94a7a3f",
+   "published_sha256": "3b58540124628286f57ea8f14e4795ba95dd90e9b64acdd2189173d7d94a7a3f",
+   "structure_sha256": "72a05ac0cab608adc51176fa9f8eb0209ebb989ffba05b2e7a9f46975d35bc06",
+   "byte_identical": true
+  },
+  "src/exactlp/test_exact_lp.py": {
+   "executed_sha256": "165a940dc7cb0c7a98b7d56a6147373c2a88d4f4aee9edb651ba7de9b257f8f3",
+   "published_sha256": "bc8bd9ef51b9c54d141b234465f9277d8ed7fc0ceea5071fb0e4120599e99e0e",
+   "structure_sha256": "0be17da25187020434c0c6def2ec44e71f3fd4b1bc9254f886b7b1a84c339291",
+   "byte_identical": false
+  },
+  "src/exactlp/verify_exactlp.cpp": {
+   "executed_sha256": "a0e07f97cf0ca3fb7dcfa7adff69623125917b1039753e1de1b88ad03a777f58",
+   "published_sha256": "db7bc0ac8bb6dadc04dd47faa609c04913484f4743c26441ca8222bd4e2ef0f5",
+   "structure_sha256": "95a0f162ae93f85bb1c7901b963cb4c4f71c01488ce06a91d9b994ca0557c606",
+   "byte_identical": false
+  },
+  "src/system/chain_system.py": {
+   "executed_sha256": "6b330164e81759ac6839b83b2666c0a1b572f84aa1d4bee81902072f7e28cd4f",
+   "published_sha256": "c5e51993255582a4b5422743c7f2f1288921f2630eb2283bfcc3cf8fe3af292c",
+   "structure_sha256": "70ea6326e9dec79090cb9e4ecb5ab2da0bdaf3154c1ff610c8ebd46f644ad6d8",
+   "byte_identical": false
+  },
+  "src/system/check_chain_system.py": {
+   "executed_sha256": "ad46840674edef86b4775be7a99a4bfb6e9680c3dabca21d1f824fa490a5fa45",
+   "published_sha256": "796d32be4e978fd5f9fe5915c5c600bd31768b5addc8a455cb1ff5375c9cd2ec",
+   "structure_sha256": "754502f7fb967ea3b035f774a38065b172a32e61d7b93adeb4a3c77e3c0c5360",
+   "byte_identical": false
+  },
+  "src/system/crosscheck_chain_system.cpp": {
+   "executed_sha256": "3196f71e8741d899e9341057c45b9897810120e8ffbb1a9a19f3b73b3540545a",
+   "published_sha256": "648651fcd27e82ea87e03c6e5f2fbda72f3211485e62c3b852e6d5bf22730197",
+   "structure_sha256": "c24853e898ee113abf909711b40534616cbf7b09022499972b86ca1b9fe0131e",
+   "byte_identical": false
+  },
+  "src/barrier/rows.py": {
+   "executed_sha256": "fd39993814d1efb8bac19b994b20172f42aab3d4a4c26e1901cb3469cf52ea22",
+   "published_sha256": "fd39993814d1efb8bac19b994b20172f42aab3d4a4c26e1901cb3469cf52ea22",
+   "structure_sha256": "d28e9187ffa312dc28c50a4cfe8edd825d6881375aa8a7d6b207304de17a9f66",
+   "byte_identical": true
+  },
+  "src/barrier/barrier.py": {
+   "executed_sha256": "d97a2bf09f7ee4bad2dc683111cce15566b29affca03888f24391c7ddca8d115",
+   "published_sha256": "f0df306c2f2ad1359d465c30e05ff0a303b6f36a4d009a66a2f657f805f0dc57",
+   "structure_sha256": "f3eae358f116d009f1df1acbbbdb9feb017890ba14608a64c5c6b677a6174145",
+   "byte_identical": false
+  },
+  "src/barrier/compare.py": {
+   "executed_sha256": "fde3a35774a4b1a38cc77079f21c027cfdfcba720e9ce709eb782cb1ee70a354",
+   "published_sha256": "64a89e8a6a905beff05b1b56ba780cc8e537afce30e033c16486f58f9a8cbf9e",
+   "structure_sha256": "ca6d93ed6a57d4d5296f4211fc733a5692e6a4f83cdc39481699e818211b9f3b",
+   "byte_identical": false
+  },
+  "src/gi_covers/gi_covers.cpp": {
+   "executed_sha256": "c939a5bd9bf563056315fe4844c232e4ff0851368bc5330279ae7a67cf1bd53c",
+   "published_sha256": "4252134adde5c67ccbbd2f56e7ee9bced3f5796341cad904945968eef9448244",
+   "structure_sha256": "ed09f68b31f392ffe0feddfa4df184def5f73d5f3061c46f317c429debe8d6b7",
+   "byte_identical": false
+  }
+ },
+ "computations": {
+  "exactlp": {
+   "executed_digest": "435423262eab5c660fd4a77176daa972e002a9a1e8960840d63dd38d070b4c20",
+   "executed_runs": [
+    {
+     "isa": "x86_64",
+     "verdict": "PASS",
+     "digest": "435423262eab5c660fd4a77176daa972e002a9a1e8960840d63dd38d070b4c20",
+     "wall_s": 50.074,
+     "result_file_sha256": "a21eba482faead15400cefa6483cb5009de4c4404f569635e6fea191cde20bca",
+     "sanitizer_builds": {
+      "undefined_behaviour": "identical output",
+      "memory": "identical output"
+     }
+    },
+    {
+     "isa": "aarch64",
+     "verdict": "PASS",
+     "digest": "435423262eab5c660fd4a77176daa972e002a9a1e8960840d63dd38d070b4c20",
+     "wall_s": 24.734,
+     "result_file_sha256": "2dd0b46e16cdf3f4a71d5a52f35f50c6ce803bbf5299ff9455087588cc6dba90",
+     "sanitizer_builds": {
+      "undefined_behaviour": "identical output",
+      "memory": "did not start: 39-bit address space of this machine"
+     }
+    }
+   ],
+   "output_sha256": {
+    "exactlp_crosscheck.json": "f3ee1c142ce2da1eff071613fd68d14bab09e0951e35750d596d8c70c175b8ba",
+    "exactlp_report.json": "601bb1220ac87f3d4b92a8b190b0fd6cb9ca0f15d1dc07b83d83a8ce05d023f2"
+   },
+   "published_digest": "7beca150f5b95794ed8570f59a2dc8eebbb66e829bde8bb1a6808ab21ae2c35b",
+   "published_source_runs": [
+    {
+     "isa": "x86_64",
+     "verdict": "PASS",
+     "wall_s": 36.3,
+     "output_sha256": {
+      "exactlp_crosscheck.json": "f3ee1c142ce2da1eff071613fd68d14bab09e0951e35750d596d8c70c175b8ba",
+      "exactlp_report.json": "601bb1220ac87f3d4b92a8b190b0fd6cb9ca0f15d1dc07b83d83a8ce05d023f2"
+     },
+     "cpp_builds_with_identical_output": [
+      "o3",
+      "ubsan",
+      "asan"
+     ]
+    },
+    {
+     "isa": "aarch64",
+     "verdict": "PASS",
+     "wall_s": 287.8,
+     "output_sha256": {
+      "exactlp_report.json": "601bb1220ac87f3d4b92a8b190b0fd6cb9ca0f15d1dc07b83d83a8ce05d023f2",
+      "exactlp_crosscheck.json": "f3ee1c142ce2da1eff071613fd68d14bab09e0951e35750d596d8c70c175b8ba"
+     },
+     "cpp_builds_with_identical_output": [
+      "o3",
+      "ubsan",
+      "asan"
+     ]
+    }
+   ],
+   "digest_payload": {
+    "hashes": {
+     "tar_sha256": "6e50cda15cffafd920a00d208147973128e86a92c350c37db7b4f7a7e69bf1c4",
+     "anchor_dat_sha256": "0ba87e70af3bbd1e1521d051cbe56baaf5f31903671e29b7fbce9eb821b949a8",
+     "py_summary_sha256": "17c5bfdf6d51a67b4de7285f74b5805b43f09dcaef04c5a80a94bacbccb980cc",
+     "o3_stdout_sha256": "f3ee1c142ce2da1eff071613fd68d14bab09e0951e35750d596d8c70c175b8ba",
+     "ubsan_debug_stdout_sha256": "f3ee1c142ce2da1eff071613fd68d14bab09e0951e35750d596d8c70c175b8ba"
+    },
+    "test_records_sha256": "f13ba362d2c87ad0dcbe7be01178dca82b46d43c3f39c67cc7285b018294c146"
+   }
+  },
+  "system": {
+   "executed_digest": "9a1333c062fb2ac5337fee196b3ea4d739db5ab1597331702d0d378560a46ef9",
+   "executed_runs": [
+    {
+     "isa": "x86_64",
+     "verdict": "PASS",
+     "digest": "9a1333c062fb2ac5337fee196b3ea4d739db5ab1597331702d0d378560a46ef9",
+     "wall_s": 107.275,
+     "result_file_sha256": "220b5fc145acf8a0cdac3783afa9db4fca4acd1ac83ee0aaba6a6983a3ac228c",
+     "sanitizer_builds": {
+      "undefined_behaviour": "identical output",
+      "memory": "identical output"
+     }
+    },
+    {
+     "isa": "aarch64",
+     "verdict": "PASS",
+     "digest": "9a1333c062fb2ac5337fee196b3ea4d739db5ab1597331702d0d378560a46ef9",
+     "wall_s": 57.869,
+     "result_file_sha256": "0ce9a9f9f35e4060bcd0b7fa84f164af4b86b94b500e133416bcd30fed5aca00",
+     "sanitizer_builds": {
+      "undefined_behaviour": "identical output",
+      "memory": "did not start: 39-bit address space of this machine"
+     }
+    }
+   ],
+   "output_sha256": {
+    "system_crosscheck.json": "fec020a0a3d5fbc9c30c950f306562cf745bb689f46a00bad5a186556dd56d72",
+    "system_report.json": "75052cfe54107927a3564b120093c0f4c05221119334127b50b8249eb73e00fb"
+   },
+   "published_digest": "e9e9777dfc81ac27b915dbdd1b4f75b21acc3bdb0567cb1ff88b3790e8fa4721",
+   "published_source_runs": [
+    {
+     "isa": "x86_64",
+     "verdict": "PASS",
+     "wall_s": 100.1,
+     "output_sha256": {
+      "system_crosscheck.json": "fec020a0a3d5fbc9c30c950f306562cf745bb689f46a00bad5a186556dd56d72",
+      "system_report.json": "75052cfe54107927a3564b120093c0f4c05221119334127b50b8249eb73e00fb"
+     },
+     "cpp_builds_with_identical_output": [
+      "o3",
+      "ubsan",
+      "asan"
+     ]
+    },
+    {
+     "isa": "aarch64",
+     "verdict": "PASS",
+     "wall_s": 378.8,
+     "output_sha256": {
+      "system_report.json": "75052cfe54107927a3564b120093c0f4c05221119334127b50b8249eb73e00fb",
+      "system_crosscheck.json": "fec020a0a3d5fbc9c30c950f306562cf745bb689f46a00bad5a186556dd56d72"
+     },
+     "cpp_builds_with_identical_output": [
+      "o3",
+      "ubsan",
+      "asan"
+     ]
+    }
+   ],
+   "digest_payload": {
+    "tar": "e9967e6ad9b4f21e9de1ce3c25976b43cb063fe29c621ae01e52d0c2252f45cb",
+    "anchor": "0ba87e70af3bbd1e1521d051cbe56baaf5f31903671e29b7fbce9eb821b949a8",
+    "python": "da3b282ce41622cdc95158113966975cbb3dd695213563908894c25d91ea81a2",
+    "cpp": "fec020a0a3d5fbc9c30c950f306562cf745bb689f46a00bad5a186556dd56d72"
+   }
+  },
+  "barrier": {
+   "executed_digest": "9598a4ad10757a2f716dff92a34296f54c83338cc5ae08f9b65294ff5d9a6549",
+   "executed_runs": [
+    {
+     "isa": "x86_64",
+     "verdict": "PASS",
+     "digest": "9598a4ad10757a2f716dff92a34296f54c83338cc5ae08f9b65294ff5d9a6549",
+     "wall_s": 275.252,
+     "result_file_sha256": "358e94333a22379f87620fbf91f5e6127fdbd440f12e04871fa1d8fbbe862532"
+    },
+    {
+     "isa": "aarch64",
+     "verdict": "PASS",
+     "digest": "9598a4ad10757a2f716dff92a34296f54c83338cc5ae08f9b65294ff5d9a6549",
+     "wall_s": 317.098,
+     "result_file_sha256": "3ef4740611ec253e5ea5d9207c52fda8226427a7ef34eb211f32216739be272a"
+    }
+   ],
+   "output_sha256": {
+    "barrier_certs.dat": "aa27db2e9c66a49d8b0e59c32732db59ac1e6790838869782c1730a1c72c4b5c",
+    "barrier_summary.json": "3ceebbdfb14e3fd4b02c2185b2455946f5332ae1268eb4d0309724bfc4985131",
+    "barrier_table.json": "d5057f5a833fb1ac1b513c0e67a920484a69eeeb3991b384294d7c82a88d8d8d"
+   },
+   "published_digest": "20b0e05f292f9b0a243a986ee167deba09e145aa398bad65b7efc0bc8224842e",
+   "published_source_runs": [
+    {
+     "isa": "x86_64",
+     "verdict": "PASS",
+     "wall_s": 655.1,
+     "output_sha256": {
+      "barrier_certs.dat": "aa27db2e9c66a49d8b0e59c32732db59ac1e6790838869782c1730a1c72c4b5c",
+      "barrier_summary.json": "3ceebbdfb14e3fd4b02c2185b2455946f5332ae1268eb4d0309724bfc4985131",
+      "barrier_table.json": "d5057f5a833fb1ac1b513c0e67a920484a69eeeb3991b384294d7c82a88d8d8d"
+     }
+    },
+    {
+     "isa": "aarch64",
+     "verdict": "PASS",
+     "wall_s": 220.5,
+     "output_sha256": {
+      "barrier_summary.json": "3ceebbdfb14e3fd4b02c2185b2455946f5332ae1268eb4d0309724bfc4985131",
+      "barrier_table.json": "d5057f5a833fb1ac1b513c0e67a920484a69eeeb3991b384294d7c82a88d8d8d",
+      "barrier_certs.dat": "aa27db2e9c66a49d8b0e59c32732db59ac1e6790838869782c1730a1c72c4b5c"
+     }
+    }
+   ]
+  },
+  "gi_covers": {
+   "executed_digest": "62d5afb988e5802615ba3747dcaaf4a189317b3e3ed19a2ff76f65593beb15dd",
+   "executed_runs": [
+    {
+     "isa": "x86_64",
+     "verdict": "PASS",
+     "digest": "62d5afb988e5802615ba3747dcaaf4a189317b3e3ed19a2ff76f65593beb15dd",
+     "wall_s": 362.582,
+     "result_file_sha256": "1bfa540594ead7e33c38503896a9ea69e562dbe905f39393814eeadeb8b3ea21",
+     "sanitizer_builds": {
+      "undefined_behaviour": "identical output",
+      "memory": "identical output"
+     }
+    },
+    {
+     "isa": "aarch64",
+     "verdict": "PASS",
+     "digest": "62d5afb988e5802615ba3747dcaaf4a189317b3e3ed19a2ff76f65593beb15dd",
+     "wall_s": 436.201,
+     "result_file_sha256": "f7f0447ea3096125b7075fdb94dd732745771ed13a3c8244a4a91e94348d3ec5",
+     "sanitizer_builds": {
+      "undefined_behaviour": "identical output",
+      "memory": "identical output"
+     }
+    }
+   ],
+   "output_sha256": {
+    "gi_covers.json": "b7738e6ec034218e9fdc46d886244eda7113db0c7ceb0cce66a3e8656f069e1e",
+    "gi_covers_summary.json": "77b96d152697671f5a3e63a4e1048546f959f87a20eb747a3127d834fb98dd5b",
+    "t6_positivity_rows.json": "e0e6045cff05c4ecda59e6d11a4800d88376726dde6af058a28183bd301022c8"
+   },
+   "published_digest": "7cea46dcecf25b25d74c7c21d1bcb08ea449019746e1f2185370bad9a994a401",
+   "published_source_runs": [
+    {
+     "isa": "x86_64",
+     "verdict": "PASS",
+     "wall_s": 1100.5,
+     "output_sha256": {
+      "gi_covers.json": "b7738e6ec034218e9fdc46d886244eda7113db0c7ceb0cce66a3e8656f069e1e",
+      "gi_covers_summary.json": "77b96d152697671f5a3e63a4e1048546f959f87a20eb747a3127d834fb98dd5b",
+      "t6_positivity_rows.json": "e0e6045cff05c4ecda59e6d11a4800d88376726dde6af058a28183bd301022c8"
+     },
+     "cpp_builds_with_identical_output": [
+      "o3",
+      "ubsan",
+      "asan"
+     ]
+    },
+    {
+     "isa": "aarch64",
+     "verdict": "PASS",
+     "wall_s": 80.8,
+     "output_sha256": {
+      "gi_covers.json": "b7738e6ec034218e9fdc46d886244eda7113db0c7ceb0cce66a3e8656f069e1e",
+      "gi_covers_summary.json": "77b96d152697671f5a3e63a4e1048546f959f87a20eb747a3127d834fb98dd5b",
+      "t6_positivity_rows.json": "e0e6045cff05c4ecda59e6d11a4800d88376726dde6af058a28183bd301022c8"
+     },
+     "cpp_builds_with_identical_output": [
+      "o3",
+      "ubsan"
+     ],
+     "note": "The memory-sanitizer build of the published source was stopped for its long run time on this machine. The original aarch64 run completed it with identical output."
+    }
+   ]
+  }
+ }
+}

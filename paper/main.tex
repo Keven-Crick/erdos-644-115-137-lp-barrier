@@ -1,0 +1,565 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=0.95in,headheight=14pt,headsep=10pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xurl}
+\usepackage[
+  hidelinks,
+  pdftitle={An Exact Linear-Programming Barrier at 115/137 for a Local Configuration System Related to Erdos Problem 644},
+  pdfauthor={Keven Crick},
+  pdfsubject={Extremal combinatorics, exact linear programming, Farkas certificates},
+  pdfkeywords={Erdos Problem 644, hypergraph transversals, property (7,2), linear programming relaxation, Farkas lemma, exact rational arithmetic}
+]{hyperref}
+\emergencystretch=3em
+\setlength{\parskip}{0pt}
+\raggedbottom
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\titleformat{\section}{\large\bfseries}{\thesection}{0.6em}{}
+\titlespacing*{\section}{0pt}{14pt plus 2pt minus 2pt}{6pt plus 1pt}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{10pt plus 1.5pt minus 1pt}{4pt plus 0.5pt}
+\captionsetup{font=small,labelfont=bf,skip=5pt}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\textit{An exact linear-programming barrier at 115/137}}
+\fancyhead[R]{\footnotesize v1.0.0 --- December 2026}
+\fancyfoot[C]{\footnotesize\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\providecommand{\doi}[1]{}
+\renewcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\newcommand{\code}[1]{\nolinkurl{#1}}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\Sys}{\Sigma}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\dl}{\delta}
+\newcommand{\JM}{J}
+\newcommand{\none}{\varnothing}
+
+\begin{document}
+
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries An Exact Linear-Programming Barrier at 115/137\par}
+\vspace{5pt}
+{\large\bfseries for a Local Configuration System Related to Erd\H{o}s Problem \#644\par}
+\vspace{10pt}
+{\large Keven Crick\par}
+\vspace{3pt}
+{\small Independent Researcher \quad\textperiodcentered\quad \href{mailto:kevencrick@icloud.com}{kevencrick@icloud.com} \quad\textperiodcentered\quad ORCID \href{https://orcid.org/0009-0005-1705-5205}{0009-0005-1705-5205}\par}
+\vspace{3pt}
+{\small Version 1.0.0 \quad\textperiodcentered\quad December 23, 2026 \quad\textperiodcentered\quad License Apache-2.0\par}
+\vspace{2pt}
+{\small DOI \code{10.5281/zenodo.25552998} \quad\textperiodcentered\quad Concept DOI \code{10.5281/zenodo.25552997}\par}
+\end{center}
+\vspace{4pt}
+
+\begin{abstract}
+\noindent
+Upper bounds for Erd\H{o}s Problem~\#644 are proved by assuming that a counterexample exists, describing a few of its edges by the sizes of their common parts, and showing that the resulting linear inequalities contradict each other. We study one such system for the case of seven edges. It has 28 variables and 88 branches and depends on a slope $\alpha$, the size of a hypothetical transversal divided by the edge size. We prove that the system is infeasible in every branch when $\alpha\ge 115/137$, and feasible for every $\alpha$ in $[5/6,115/137)$. Infeasibility follows from one identity between five rows, and feasibility from two explicit points, so both parts can be checked by hand. We determine the set of limit points at the threshold and what a further inequality would have to gain to lower it. We then examine all tests that place two already constructed edges $G$ and $I$ in the same list of seven. An exhaustive enumeration shows that none of them moves the threshold, although the same inequalities force $G$ and $I$ to share about two thirds of their points at the previously known extreme point of slope $162/193$.
+\textbf{Scope.} The number $115/137$ is the exact sharpness barrier of a linear-programming relaxation of a local configuration system. It is not a statement about the combinatorial quantity $f(k,7)$ of the problem. A feasible point of the relaxation is not a hypergraph, and nothing here is a counterexample to, or a lower bound on, $f(k,7)$. All computations use exact rational arithmetic and gave identical output on two processor architectures.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The problem}
+
+Let $k\ge1$, and let $\mathcal H$ be a family of $k$-element sets, called edges. A \emph{transversal} is a set that meets every edge, and $\tau(\mathcal H)$ is the smallest size of one. The family has \emph{property $(r,2)$} if any $r$ of its edges can be met by two points. Let $f(k,r)$ be the largest value of $\tau(\mathcal H)$ over all such families. Erd\H{o}s, Fon-Der-Flaass, Kostochka and Tuza~\cite{EFKT1992} determined $f(k,r)$ for $r\le6$; in particular $f(k,6)=k$. Problem~\#644 in Bloom's collection~\cite{Bloom644}, which goes back to~\cite{EFKT1992} and to Erd\H{o}s~\cite{Erdos1997}, asks whether
+\[
+f(k,7)=\bigl(\tfrac34+o(1)\bigr)k ,
+\]
+and whether $f(k,r)/k$ converges for every fixed $r\ge3$. The question belongs to a wide field around intersection and colouring properties of set families, for which Erd\H{o}s and Hajnal~\cite{ErdosHajnal1961} is an early source; matchings, the dual notion to transversals, are studied for example by Kostochka and R\"odl~\cite{KostochkaRodl1998}.
+
+Known upper bounds for $r=7$ have the form $\alpha k$ plus a bounded or lower-order term, and we call $\alpha$ the \emph{slope}. Fon-Der-Flaass, Kostochka and Woodall~\cite{FKW1999} obtained slope $7/8$. Our earlier release~\cite{Crick2026r7} proves $f(k,7)\le\lceil 37k/44\rceil$ for $k\ge2$ with a formal proof. Such arguments fix a small number of edges of a supposed counterexample, record the sizes of their common parts, and derive linear inequalities. The slope at which the inequalities stop being contradictory is the limit of the method, and it is useful to know this limit exactly: it tells us whether a better case analysis could still help or whether a new inequality is needed.
+
+\subsection{Results}
+
+We take one concrete system of this kind, denoted $\Sys(\alpha)$ and defined in Section~\ref{sec:system}. It describes five edges $B,C,E,G,I$ of a hypothetical counterexample in the branch of the case analysis that resists longest. Its 28 variables are normalized sizes, and a disjunction of 88 branches accounts for case distinctions.
+
+\begin{enumerate}[leftmargin=*,itemsep=2pt,topsep=3pt]
+\item \textbf{Exact threshold} (Theorem~\ref{thm:main}). For $5/6\le\alpha<1$, the system $\Sys(\alpha)$ is feasible if and only if $\alpha<115/137$. The proof of infeasibility is a single identity between five rows.
+\item \textbf{Limit set and required gain} (Theorem~\ref{thm:limit}, Propositions~\ref{prop:gain} and~\ref{prop:prices}). We describe all limit points at the threshold and derive exact conditions that a further inequality must meet to be useful.
+\item \textbf{Joint tests} (Theorem~\ref{thm:joint}). We add every test that uses $G$ and $I$ in one list of seven edges without constructing a new edge. The threshold stays at $115/137$. For the test with five fixed edges we also give a short proof that it cannot exclude the known extreme point at slope $162/193$ (Proposition~\ref{prop:two}).
+\item \textbf{Forced coincidence} (Proposition~\ref{prop:forcing}). The same inequalities bound $\abs{G\cap I}$ from below. At the extreme point, $G$ and $I$ share at least $907/7$ of $193$ points.
+\end{enumerate}
+
+\subsection{What the results do not say}\label{sec:scope}
+
+This separation matters for everything below.
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=3pt]
+\item \textbf{The threshold concerns the relaxation, not $f(k,7)$.} $\Sys(\alpha)$ collects linear conditions on the sizes of a few intersections. It does not describe a whole family, and it ignores that sizes are integers.
+\item \textbf{A feasible point is not a hypergraph.} That $\Sys(\alpha)$ is feasible below $115/137$ means that these inequalities cannot rule out the slope. It does not show that a family with that slope exists, and it gives no lower bound on $f(k,7)$.
+\item \textbf{We claim no new upper bound either.} The rows are motivated by properties of a counterexample, but their combinatorial derivation is not proved in this paper. The upper bound for which we have published a proof remains the one with slope $37/44$ in~\cite{Crick2026r7}.
+\end{itemize}
+
+\subsection{Related work}\label{sec:related}
+
+We searched the problem page~\cite{Bloom644}, the bibliographic services Crossref and DataCite, and arXiv for work on this problem up to December 23, 2026. Kostochka~\cite{Kostochka2002} treats property $(p,2)$ for general $p$, and Buci\'c, Kor\'andi and Sudakov~\cite{BKS2021} connect questions of this type with coverings of edge-coloured graphs. Several works from the last months of 2026 improve or complement the $7/8$ bound: a public release with slope $11/13$~\cite{Sky2026}, kernel-checked bounds by Xiang~\cite{Xiang2026}, bounds and exact small values by Hashimoto~\cite{Hashimoto2026}, and a manuscript by Moreno Ruiz~\cite{Moreno2026} that states slope $157/187$. None of the sources we found determines the exact threshold of a constraint system with adaptive edges such as the one below. The nearest result we know is our own: the 56 homogeneous rows behind~\cite{Crick2026r7} saturate exactly at $37/44$, as shown in~\cite{Crick2026unified}. The present system is different, and its threshold is smaller. A search of this kind can miss work, in particular unindexed manuscripts.
+
+The tools are classical. Infeasibility of linear inequalities is certified by nonnegative combinations, as in Farkas~\cite{Farkas1902}, and our solver uses the simplex method with the pivoting rule of Bland~\cite{Bland1977}.
+
+\section{The configuration system}\label{sec:system}
+
+\subsection{Tests with seven edges}
+
+The rows of the system are motivated by one principle, which we state because it explains the role of the number seven and is used again in Section~\ref{sec:joint}.
+
+\begin{lemma}\label{lem:block}
+Let $\mathcal H$ have property $(7,2)$ and let $T<\tau(\mathcal H)$. Let $A_1,\dots,A_a\in\mathcal H$ be edges and $S_1,\dots,S_b$ sets of at most $T$ points, with $a+b\le7$. Then there are points $p,q$, possibly equal, such that $\{p,q\}$ meets every $A_i$ and is contained in no $S_j$.
+\end{lemma}
+\begin{proof}
+No $S_j$ is a transversal, so there is an edge $N_j$ disjoint from $S_j$. The at most seven edges $A_1,\dots,A_a,N_1,\dots,N_b$ are met by some $\{p,q\}$. If $\{p,q\}\subseteq S_j$, this set would miss $N_j$.
+\end{proof}
+
+We call the $A_i$ \emph{anchors} and the $S_j$ \emph{blocks}. If the blocks can be chosen so that every pair meeting all anchors lies inside one block, Lemma~\ref{lem:block} gives a contradiction. In a counterexample, every such choice must therefore have a block with more than $T$ points. An edge obtained because it avoids a chosen set of at most $T$ points is called a \emph{reply}. Replies can be used as anchors in later tests, which makes the argument adaptive.
+
+\subsection{Constants and variables}
+
+We measure all sizes in units in which an edge has $K$ points and a block has room for $T$ points, so $\alpha=T/K$. Table~\ref{tab:const} lists the constants, which are integer combinations of $K$ and $T$.
+
+\begin{table}[t]
+\centering\small
+\caption{Constants of the system and their values at the slopes used below.}\label{tab:const}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Constant & Definition & $(120,100)$ & $(193,162)$ & $(137,115)$\\
+\midrule
+$f$ & $K-T$ & 20 & 31 & 22\\
+$Q$ & $2T-K$ & 80 & 131 & 93\\
+$P$ & $3T-2K$ & 60 & 100 & 71\\
+$L$ & $4T-3K$ & 40 & 69 & 49\\
+$\dl$ & $6T-5K=L-2f$ & 0 & 7 & 5\\
+$\JM$ & $11K-13T$ & 20 & 17 & 12\\
+$c_0$ & $7K-8T$ & 40 & 55 & 39\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The starting point is a triple of edges $B,C,E$ without a common point, chosen extremal in a suitable sense, with $x=\abs{B\cap E}\ge y=\abs{B\cap C}$ and $z=\abs{C\cap E}$. The edge $G$ is a reply that avoids $B\cap C$ and the part of $B$ outside $C\cup E$. The edge $I$ is a reply that avoids $B\cap E$ and the same part of $B$. Let $U=C\setminus(B\cup E)$ and $V=E\setminus(B\cup C)$. Nine coordinates $X,Y,w,C_1,C_2,D_1,D_2,R,S$ parametrize the sizes:
+\begin{gather*}
+x=L+X,\qquad y=L+Y,\qquad z=2L-P+X+Y-w,\\
+h=\abs{B\cap G}=c_0-X-D_1,\qquad h'=\abs{B\cap I}=c_0-Y-D_2,\\
+\abs{C\cap G}=x+C_1,\qquad \abs{E\cap I}=y+C_2,\\
+\abs{V\cap G}=L+D_1-R,\qquad \abs{U\cap I}=L+D_2-S.
+\end{gather*}
+Nineteen further variables are the sizes of regions. Each of $B\cap E$, $B\cap C$, $C\cap E$, $U$, $V$ and the outside of $B\cup C\cup E$ is divided according to membership in $G$ and $I$; one more variable is the part of $B$ outside $C\cup E$. For example $u_{GI}=\abs{U\cap G\cap I}$, and $u_\none$ is the part of $U$ outside $G\cup I$. The replies can be chosen so that $C\cap E\cap G\cap I$ is empty, and the system assumes this. We write $s=\abs{G\cap I}$.
+
+\subsection{Rows and branches}
+
+Two quantities deserve a name because the critical rows contain them. Put
+\[
+\eps_1=S-R+4Y-2X-2w-\dl,\qquad \eps_2=R-S+4X-2Y-2w-\dl .
+\]
+In the case analysis behind the system, a final test succeeds unless both of the following \emph{closing rows} hold:
+\begin{equation}\label{eq:closing}
+3\eps_1-(x-2f)>0,\qquad 3\eps_2-(y-2f)>0 .
+\end{equation}
+The system contains 82 common rows. They comprise the bounds on the coordinates, among them
+\begin{equation}\label{eq:box}
+X-Y\ge0,\qquad \JM-2X-Y\ge0,\qquad w>0,
+\end{equation}
+the closing rows~\eqref{eq:closing}, the identities that express each edge and each intersection as the sum of its regions, the nonnegativity of all regions, and two bounds for the triple $(B,G,I)$, whose edges have no common point. The remaining conditions on this triple are disjunctions. Either one of its three pairwise intersections has more than $Q$ points, or all have at most $Q$ points and
+\begin{equation}\label{eq:arm}
+(2s-Q)_++(2h-Q)_++(2h'-Q)_+>s+h+h'-T ;
+\end{equation}
+moreover, none of the three sizes lies strictly between $L-\dl$ and $y$. The first disjunction gives $3+2^3=11$ cases, where $2^3$ counts the sign patterns in~\eqref{eq:arm}, and the second gives $2^3=8$, for a total of 88 branches. Appendix~\ref{app:rows} lists all common rows, and \code{src/barrier/rows.py} is the authoritative version.
+
+\begin{definition}
+$\Sys(\alpha)$ is \emph{feasible} if at least one branch has a real solution for $T/K=\alpha$. The \emph{threshold} is the supremum of the slopes in $[5/6,1)$ at which it is feasible.
+\end{definition}
+
+Every row is a homogeneous linear form in $K$, $T$ and the variables, with integer coefficients. This allows us to scale solutions and, more importantly, to add solutions that belong to different slopes.
+
+\section{The exact threshold}\label{sec:threshold}
+
+\begin{theorem}\label{thm:main}
+Let $5/6\le\alpha<1$. The system $\Sys(\alpha)$ is feasible if and only if $\alpha<115/137$.
+\end{theorem}
+
+\begin{proof}
+\emph{Infeasibility.} All branches contain the five rows in~\eqref{eq:closing} and~\eqref{eq:box}. For all values of the variables,
+\begin{multline}\label{eq:farkas}
+5(X-Y)+10(\JM-2X-Y)+36w\\
++3\bigl(3\eps_1-(x-2f)\bigr)+3\bigl(3\eps_2-(y-2f)\bigr)=2(115K-137T).
+\end{multline}
+To see this, note that $\eps_1+\eps_2=2X+2Y-4w-2\dl$ and that $R$ and $S$ cancel. The last two terms on the left sum to
+\[
+18X+18Y-36w-18\dl-3(2L+X+Y-4f)=15X+15Y-36w-24\dl ,
+\]
+because $L-2f=\dl$. The coefficients of $X$, $Y$ and $w$ in~\eqref{eq:farkas} are therefore $5-20+15$, $-5-10+15$ and $36-36$, all zero. What remains is $10\JM-24\dl=(110+120)K-(130+144)T=230K-274T$.
+
+In a solution, the left side of~\eqref{eq:farkas} is positive, since its terms are nonnegative and the last three are positive. Hence $115K>137T$, that is, $\alpha<115/137$.
+
+\emph{Feasibility.} Table~\ref{tab:points} gives a point $A$ with $(K,T)=(120,100)$ and a point $B$ with $(K,T)=(137,115)$. Both belong to the branch in which $s\ge Q/2$ is the only active term of~\eqref{eq:arm}, $s\ge y$, and $h,h'\le L-\dl$. Table~\ref{tab:slack} in Appendix~\ref{app:rows} evaluates every row of this branch. At $A$ all rows hold, and the strict ones hold strictly. At $B$ all rows hold if the strict signs are relaxed. Since the rows are homogeneous and linear, $aA+bB$ with $a>0$ and $b\ge0$ satisfies all rows, including the strict ones. Its slope $(100a+115b)/(120a+137b)$ takes every value in $[5/6,115/137)$.
+\end{proof}
+
+\begin{table}[t]
+\centering\small
+\caption{The points $A$ (slope $5/6$) and $B$ (slope $115/137$). Region sizes that are zero at both points are omitted: $u_I$, $u_\none$, $v_G$ and the common part of $G$ and $I$ outside $B\cup C\cup E$. The last row gives the traces of a further edge $F$ used in Sections~\ref{sec:joint} and~\ref{sec:wider}.}\label{tab:points}
+\begin{tabularx}{\linewidth}{@{}lYY@{}}
+\toprule
+ & $A$, $(K,T)=(120,100)$ & $B$, $(K,T)=(137,115)$\\
+\midrule
+Coordinates & $X=Y=5$, $w=1$, $C_1=5$, $C_2=0$, $D_1=0$, $D_2=5$, $R=S=5$ & $X=Y=4$, $w=C_1=C_2=D_1=D_2=0$, $R=S=3$\\
+$B\cap E$: in $G$, not in $G$ & $35,\ 10$ & $35,\ 18$\\
+$B\cap C$: in $I$, not in $I$ & $30,\ 15$ & $35,\ 18$\\
+$C\cap E$: in $G$, in $I$, in neither & $4,\ 4,\ 21$ & $4,\ 4,\ 27$\\
+$u_G,\ u_{GI}$ & $6,\ 40$ & $3,\ 46$\\
+$v_I,\ v_{GI},\ v_\none$ & $6,\ 35,\ 5$ & $3,\ 46,\ 0$\\
+Rest of $B$, $G$, $I$ & $30,\ 0,\ 5$ & $31,\ 3,\ 3$\\
+$s=\abs{G\cap I}$ & $75$ & $92$\\
+\midrule
+$\abs{CF},\abs{BF},\abs{EF\cap V},\abs{BEF},\abs{CEF}$ & $50,\ 30,\ 40,\ 16,\ 8$ & $57,\ 35,\ 45,\ 12,\ 8$\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.86\linewidth,height=5.3cm,xmin=0.8325,xmax=0.8435,ymin=-1.2,ymax=2.1,
+  xlabel={slope $\alpha=T/K$},ylabel={certificate value $/K$},
+  xtick={0.833333,0.839416},xticklabels={$\tfrac56$,$\tfrac{115}{137}$},
+  ytick={0,1,1.666667},yticklabels={$0$,$1$,$\tfrac53$},
+  axis lines=left,tick label style={font=\small},label style={font=\small},clip=false]
+\fill[black!9] (axis cs:0.833333,0) rectangle (axis cs:0.839416,1.95);
+\addplot[black,very thick,domain=0.833333:0.8430] {230-274*x};
+\addplot[black,thin,dashed] coordinates {(0.8325,0) (0.8433,0)};
+\addplot[only marks,mark=*,mark size=2.1pt,black] coordinates {(0.833333,1.666667)};
+\addplot[only marks,mark=o,mark size=2.4pt,black,thick] coordinates {(0.839416,0)};
+\node[font=\small,anchor=west] at (axis cs:0.83355,1.76) {$A$};
+\node[font=\small,anchor=south west] at (axis cs:0.83945,0.04) {$B$};
+\node[font=\small] at (axis cs:0.8358,0.42) {feasible};
+\node[font=\small,anchor=west] at (axis cs:0.8406,0.95) {infeasible};
+\end{axis}
+\end{tikzpicture}
+\caption{The value $2(115K-137T)/K=230-274\alpha$ of the five-row certificate~\eqref{eq:farkas}. A solution needs a positive value. The points $aA+bB$ realize every slope in the shaded range. The figure describes the relaxation only.}\label{fig:value}
+\end{figure}
+
+\begin{remark}
+The certificate is not unique. For instance, $\JM-2X-Y\ge0$ follows from two other rows, $C_1\ge0$ and $\JM-2X-Y-C_1\ge0$, and may be replaced by them. A new row is therefore useful only if it changes the threshold; it is not enough that it replaces one of the five rows.
+\end{remark}
+
+\begin{remark}\label{rem:strict}
+At $\alpha=115/137$ the three strict signs $w>0$ and~\eqref{eq:closing} carry the exclusion. If all three are relaxed and all other strict signs are kept, exactly two of the 88 branches become feasible, and the other 86 remain infeasible. If any one of the three is strict again, all 88 are infeasible.
+\end{remark}
+
+\begin{remark}
+Below the threshold, two branches are feasible at every slope we tested: the one used in the proof, where $s\le Q$, and the one with $s>Q$ and the same bounds on $h$ and $h'$. Appendix~\ref{app:families} gives an explicit solution family for each. Excluding only one of the two cases $s\le Q$ and $s>Q$ would leave the threshold unchanged.
+\end{remark}
+
+\subsection{Exhaustive confirmation}
+
+The proof does not depend on a computer. We nevertheless decided the system independently of it. An exact rational solver was applied at 81 slopes: all 76 fractions $T/K$ in $[5/6,115/137]$ with $K\le200$, and the fractions met by a Stern--Brocot search with denominators up to $1000$. This gave 7,371 decided systems, of which $81\cdot88=7{,}128$ are branches of $\Sys$ and the other 243 belong to a weaker variant of three branches, used as a cross-check. Of the 7,128 verdicts, 6,968 are infeasible, each with an integer certificate, and 160 are feasible, each with a rational solution. The verdict changes exactly once, at $115/137$. All 7,128 certificates and solutions are included in the release, and the verifier checks them against the rows again.
+
+\section{The limit set, and what a new row must gain}\label{sec:limit}
+
+Fix the scale $K=137$, $T=115$ and relax the strict signs. A solution of the relaxed common rows is called a \emph{limit point}.
+
+\begin{theorem}\label{thm:limit}
+Every limit point satisfies
+\begin{gather*}
+X=Y=4,\quad w=C_1=C_2=0,\quad R=S\in[0,3],\\
+h,h'\in[32,35],\qquad s\in[92,101].
+\end{gather*}
+Each of these ranges is attained at both ends. In comparison, $Q=93$.
+\end{theorem}
+
+\begin{proof}
+The left side of~\eqref{eq:farkas} is zero and its terms are nonnegative, so all five vanish: $X=Y$, $2X+Y=12$ and $w=0$, hence $X=Y=4$. The first closing row becomes $3(S-R+3)=9$, so $R=S$. The rows $0\le C_1\le\JM-2X-Y=0$ give $C_1=0$, and similarly $C_2=0$. The rows $D_1\ge0$ and $D_1\le R$ (from $\abs{V\cap G}\le\abs V$) give $h=35-D_1\in[35-R,35]$, and likewise for $h'$. One of the branch rows reads $\abs{C\cap G}+(c_0+3X-2Y-2w-S)\ge Q$, that is $53+43-S\ge93$, so $S\le3$.
+
+It remains to bound $s$. We have $\abs{U}=49$ and $\abs{C\cap G}=53$, while $G$ contains at most $Y-w=4$ points of $C\cap E$. So $G$ contains all of $U$, and $u_{GI}=\abs{U\cap I}=49+D_2-S$. In the same way $v_{GI}=49+D_1-R$. The part of $G$ outside $B\cup C\cup E$ has $R-C_1=R$ points, and between $0$ and $R$ of them lie in $I$. Therefore $98+D_1+D_2-2R\le s\le98+D_1+D_2-R$, and with $0\le D_1,D_2\le R\le3$ we get $92\le s\le101$. The exact solver confirmed that every end point is attained.
+\end{proof}
+
+\begin{proposition}\label{prop:gain}
+Let $\rho$ be a homogeneous linear form in $K$, $T$ and the variables. Suppose that some limit point $z$ satisfies the relaxed rows of a branch that is feasible for slopes just below $115/137$, and that $\rho(z)>0$. Then adding the row $\rho>0$ to the system leaves the threshold at $115/137$.
+\end{proposition}
+\begin{proof}
+Let $v$ be a solution of that branch at some slope below $115/137$. For small $t>0$ the point $z+tv$ satisfies all rows of the branch, the strict ones strictly, and $\rho(z+tv)>0$. Its slope tends to $115/137$ from below as $t\to0$.
+\end{proof}
+
+Every limit point belongs to one of the two surviving branches, because $s\ge92>y=53$ and $h,h'\le35<L-\dl=44$. So a single additional row lowers the threshold only if it is violated or tight on \emph{all} limit points. Table~\ref{tab:gain} applies this to the rows about the triple $(B,G,I)$, which were the natural candidates. None of them is close to binding. To act alone, the bound on $s+h+h'$ would have to be stronger by at least $19$ units, that is $19/137$ of an edge, and the upper bound on $h$ by at least $12/137$ of an edge.
+
+\begin{table}[t]
+\centering\small
+\caption{Slack of the $(B,G,I)$ rows on the limit set, in units with $K=137$. All ranges are exact.}\label{tab:gain}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Row & Smallest slack & Largest slack\\
+\midrule
+$3K-2T-(s+h+h')>0$ & 13 & 19\\
+inequality~\eqref{eq:arm} with $s$ active & 44 & 59\\
+$s-y\ge0$ & 39 & 48\\
+$(L-\dl)-h\ge0$, and the same for $h'$ & 9 & 12\\
+$K-s\ge0$ & 36 & 45\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The coefficients in~\eqref{eq:farkas} also measure the effect of improving one of the five critical rows.
+
+\begin{proposition}\label{prop:prices}
+Let $\lambda=5,10,36,3,3$ for the five rows in the order of~\eqref{eq:farkas}. If one of these rows, say $\rho\ge0$ or $\rho>0$, is replaced by $\rho\ge\theta K$ with $\theta>0$, the system is infeasible for every $\alpha\ge\dfrac{115}{137}-\dfrac{\lambda\theta}{274}$.
+\end{proposition}
+\begin{proof}
+At least two of the remaining rows are strict, so the sum in~\eqref{eq:farkas} is now larger than $\lambda\theta K$. This means $230-274\alpha>\lambda\theta$.
+\end{proof}
+
+For example, lowering $\JM$ by one unit at scale $K=137$, with the other constants unchanged, excludes all slopes from $115/137-5/18769$ upward. Relative to the size of the change, the row $w>0$ has the largest effect and the closing rows have the smallest.
+
+\section{Tests that use both replies}\label{sec:joint}
+
+The system uses $G$ and $I$ mostly in separate tests. Since both edges already exist, a list of seven edges may contain both of them at no additional cost. This suggests a family of tests that could, in principle, lower the threshold. This section shows that they do not.
+
+\subsection{Covers and their loads}
+
+Fix anchors $\mathcal A$ and a number $b$ of blocks. Two regions form a \emph{hitting pair} if a point from each together meet all anchors. A \emph{cover} assigns to every point of the regions a set of blocks, such that the points of each hitting pair share a block. By Lemma~\ref{lem:block}, in a counterexample every cover has a block with more than $T$ points. We call the largest block size the \emph{load} of the cover and allow regions to be divided among blocks in arbitrary real proportions, which can only make the load smaller.
+
+It suffices to consider finitely many patterns. For a region, the block sets used by its points can be reduced to an antichain, the \emph{menu} of the region, and the menu of a region can be replaced by the minimal block sets that meet all choices of its neighbours. Patterns that are stable under this operation are called \emph{closed}. Passing to a closed pattern never increases the load. The program \code{src/gi_covers/gi_covers.cpp} enumerates all closed patterns for the anchor sets in Table~\ref{tab:covers}, for each of the $2^{10}=1024$ assumptions about which of ten regions are empty.
+
+In total 392,531 covers were enumerated and verified on 6,667,144 hitting pairs. Of these, 384,520 belong to the joint tests, where the test with six anchors is counted once for each of two extreme positions of $F$. The other 8,011 come from two known tests with other anchors, which the enumeration had to reproduce as a positive control.
+
+\subsection{The threshold does not move}
+
+\begin{table}[t]
+\centering\small
+\caption{Joint tests at the point $B$, where a block has room for $T=115$ points. ``Applicable'' counts closed covers whose emptiness assumptions hold at $B$. A test would exclude $B$ if some cover had load at most $115$.}\label{tab:covers}
+\begin{tabular}{@{}lcrrcc@{}}
+\toprule
+Anchors & Blocks & Covers & Applicable & Least load at $B$ & Excess over $115$\\
+\midrule
+$B,C,E,G,I$ & 2 & 480 & 36 & $138$ & $23$\\
+$B,C,G,I$ & 3 & 1,936 & 1,041 & $233/2$ & $3/2$\\
+$B,E,G,I$ & 3 & 1,936 & 1,041 & $233/2$ & $3/2$\\
+$C,E,G,I$ & 3 & 364,196 & 209,536 & $132$ & $17$\\
+$B,G,I$ & 4 & 15,889 & 15,889 & $959/8$ & $39/8$\\
+$B,C,E,G,I,F$ & 1 & $18+18$ & $1+1$ & $194,\ 201$ & $79,\ 86$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{theorem}\label{thm:joint}
+Extend $\Sys(\alpha)$ by the condition that every cover for the anchor sets and block numbers in Table~\ref{tab:covers} has load greater than $T$, and by the rows for $F$ in Section~\ref{sec:wider}, including~\eqref{eq:missing}. The extended system is feasible for all $\alpha<115/137$ sufficiently close to $115/137$ and infeasible for $115/137\le\alpha<1$.
+\end{theorem}
+\begin{proof}
+Infeasibility is inherited from Theorem~\ref{thm:main}. For feasibility consider $v_t=B+tA$ with small $t>0$. It satisfies the rows of $\Sys$, and those for $F$ by Section~\ref{sec:wider}. Every region that is nonempty at $B$ is nonempty at $v_t$, so a cover at $v_t$ restricts to a cover at $B$. For a fixed pattern of menus, the least load is the value of a linear program that depends continuously on the region sizes. By Table~\ref{tab:covers}, its value at $B$ is at least $115+3/2$. There are finitely many patterns, so for small $t$ all loads at $v_t$ exceed the room $115+100t$. The slope of $v_t$ is less than $115/137$ and tends to it.
+\end{proof}
+
+The numbers in Table~\ref{tab:covers} come from the exhaustive enumeration. The verifier of this release confirms the essential statement, that no load is $115$ or less, by a separate method in a different language. It searches through \emph{all} menu assignments, closed or not, and bounds the largest block from below by weighted averages of the blocks. For the first three rows of the table it also shows that the stated values cannot be undercut, and for the last row it recomputes them.
+
+The enumeration also evaluated all applicable covers at $A$ and at four points between $A$ and $B$, with slopes $1115/1337$, $215/257$, $47/56$ and $5755/6856$. No cover excludes any of these points. At the slopes $5/6$ and $1115/1337$ the traces of $F$ violate the second row in~\eqref{eq:missing}. For the test with six anchors, only the points of slope $215/257$ and above are therefore meaningful, which suffices for Theorem~\ref{thm:joint}.
+
+Some tests succeed under the additional assumption that certain regions are empty. Such a test yields a conditional result: the total size of these regions is positive. For the parts of $F$, nine of 16 patterns at the extreme point of the next subsection give such rows. All nine are strictly positive on the whole box that contains the limit set, with values of at least $34$ units, so none of them can lower the threshold alone.
+
+\subsection{Two blocks are not enough}
+
+A point of slope $162/193$ has been known as an extreme solution of the coordinate rows: $X=Y=119/21$, $w=D_1=1/21$, $C_1=C_2=D_2=0$, $R=S=89/21$. We ask whether a test with the five anchors $B,C,E,G,I$ and two blocks can exclude it.
+
+\begin{proposition}\label{prop:forcing}
+All solutions of the region identities satisfy
+\[
+u_{GI}\ge L-\JM+2X+Y+C_1+D_2-S,\qquad v_{GI}\ge L-\JM+X+2Y+C_2+D_1-R .
+\]
+At the point of slope $162/193$ these bounds are attained and determine all regions of $U$ and $V$. In particular $\abs{G\cap I}\ge 907/7$, which is more than $67\%$ of $K=193$.
+\end{proposition}
+\begin{proof}
+At most $Y-w$ points of $G$ lie in $C\cap E$, so $\abs{U\cap G}\ge\abs{C\cap G}-(Y-w)$. Since $u_{GI}\ge\abs{U\cap G}+\abs{U\cap I}-\abs U$, inserting $\abs{C\cap G}=L+X+C_1$, $\abs{U\cap I}=L+D_2-S$ and $\abs U=L+\JM-X-2Y+w$ gives the first bound. The second follows in the same way. At the given point the right sides are $1360/21=\abs{U\cap I}$ and $1361/21=\abs{V\cap G}$, which are also upper bounds, and their sum is $907/7$.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[every node/.style={font=\small},r/.style={draw,rounded corners=2pt,minimum height=6.5mm,inner xsep=5pt},c/.style={r,fill=black!10,thick}]
+\node[c] (xg) at (0,0) {$BE\cap G$: $\frac{345}{7}$};
+\node[c] (yi) at (4.6,0) {$BC\cap I$: $\frac{148}{3}$};
+\node[c] (ug) at (-2.3,-1.35) {$u_{GI}$: $\frac{1360}{21}$};
+\node[c] (vg) at (6.9,-1.35) {$v_{GI}$: $\frac{1361}{21}$};
+\node[r] (zi) at (0,1.25) {$CE\cap I$: $\frac{118}{21}$};
+\node[r] (zg) at (4.6,1.25) {$CE\cap G$: $\frac{118}{21}$};
+\node[r] (x0) at (-2.3,-2.65) {$BE\setminus G$: $\frac{533}{21}$};
+\node[r] (y0) at (6.9,-2.65) {$BC\setminus I$: $\frac{76}{3}$};
+\draw (xg)--(yi) (xg)--(ug) (yi)--(vg) (xg)--(zi) (yi)--(zg) (ug)--(x0) (vg)--(y0);
+\end{tikzpicture}
+\caption{Hitting pairs for the anchors $B,C,E,G,I$ at the point of slope $162/193$, with region sizes in units where $K=193$. Regions without a partner are omitted. The graph is a tree; shaded regions have more than one neighbour.}\label{fig:tree}
+\end{figure}
+
+\begin{proposition}\label{prop:two}
+At the point of slope $162/193$, every cover for the anchors $B,C,E,G,I$ with two blocks has load at least $1188/7>162$. Such a test cannot exclude this point.
+\end{proposition}
+\begin{proof}
+The hitting pairs among the nonempty regions form the tree in Figure~\ref{fig:tree}. Suppose first that some shaded region has all its points in both blocks. The two loads then sum to at least the total size plus the size of this region, that is, at least $2031/7+345/7$. One load is at least half of this, $1188/7$. Otherwise choose in each shaded region a point that lies in only one block. Shaded regions that are adjacent have their chosen points in the same block, and the shaded regions are connected, so all chosen points lie in the same block, say the first. Every region has a shaded neighbour, hence all its points lie in the first block, whose load is $2031/7>162$.
+\end{proof}
+
+Exhaustive search gives the optimum $4082/21\approx194.4$. The conclusion remains true under each of the 1024 emptiness assumptions. For the tests with three blocks, the least loads of applicable covers at this point, when $G$ and $I$ share no points outside $B\cup C\cup E$, are $3446/21$, $6893/42$ and $2603/14$, again more than $162$; for the triple $(B,G,I)$ with four blocks the least load is $1351/8$. The first of these exceeds $162$ by only $44/21$. The joint tests come close to this point but do not reach it.
+
+\section{Relation to the wider system}\label{sec:wider}
+
+$\Sys(\alpha)$ is a part of a larger system, which has further variables for a third reply $F$ and a tree of case distinctions with 2,846 leaves. The release contains the tools with which we connected the two.
+
+\paragraph{Solver.} \code{src/exactlp/exact_lp.py} decides systems of strict and non-strict linear inequalities over the rationals and returns either a solution or an integer certificate of infeasibility. It passed 48 test systems, and its certificates are checked by a separate C++ program.
+
+\paragraph{Generator.} \code{src/system/chain_system.py} produces the rows of every leaf at any slope. We compared it with a corpus of 2,846 certificates for the slope $115/137$, which stems from separate unpublished work of the author and is included as test data. All 109,375 rows agree in order, strictness and every integer, and all certificates remain valid with the generated rows. Checking only that certificates remain valid would be a weak test. If $\JM$ is lowered by one, or if $K$ and $T$ are exchanged, all 2,846 certificates still pass, and only the comparison of rows reveals the change.
+
+\paragraph{Two encodings.} The rows of $\Sys$ were written separately from the generator, from a specification rather than from its code. The 44 rows that occur in both agree as linear forms. The two encodings are not fully independent, because they rest on the same notes, so a mistake in the notes would affect both.
+
+\paragraph{The larger leaf.} The points $A$ and $B$, with the traces of $F$ in Table~\ref{tab:points}, also satisfy all 109 rows of one leaf of the larger system that includes the joint $(G,I)$ rows: $A$ strictly, and $B$ with the same three strict signs relaxed. By the argument of Theorem~\ref{thm:main}, this leaf stays feasible on $[5/6,115/137)$. The additional rows for $F$ therefore do not lower the threshold on this leaf.
+
+\paragraph{Faithful does not mean complete.} The generator reproduces every row that the corpus uses. This does not imply that it contains every valid row, and in fact two are missing. The reply $F$ avoids $B\cap C$, $B\cap E\cap G$ and $C\cap E\cap G$. Hence $C\cap F$ consists of $C\cap E\cap F$ and a part of $U$, and $B\cap E\cap F$ lies outside $G$:
+\begin{equation}\label{eq:missing}
+\abs{C\cap F}-\abs{C\cap E\cap F}\le\abs U,\qquad \abs{B\cap E\cap F}\le\abs{(B\cap E)\setminus G}.
+\end{equation}
+The left and right sides are $49,49$ and $12,18$ at $B$, so $B$ satisfies both rows. At $A$ they are $42,46$ and $16,10$, so $A$ violates the second row. On the segment between the points the second row holds exactly for slopes of at least $215/257$. With both rows added, the leaf is therefore still feasible on $[215/257,115/137)$, and its threshold is unchanged. Other valid rows may be missing as well. Our results are about the rows that are listed, not about all conditions that a counterexample must satisfy.
+
+\section{Verification}\label{sec:verification}
+
+The four programs were run on an x86\_64 and an aarch64 machine, and all outputs agree byte for byte (Table~\ref{tab:runs}). The C++ programs were also built with sanitizers for undefined behaviour and memory errors and printed the same output; on one aarch64 machine the memory sanitizer could not start for the solver and generator checks because of its address-space layout. For publication we removed internal labels from comments and strings and renamed a few identifiers. The published sources were then run again on both architectures. The barrier computation reproduces the original digest exactly; for the others the receipts list original and new digests side by side.
+
+\begin{table}[t]
+\centering\small
+\caption{Computations. Digests are the first 16 hexadecimal digits of the SHA-256 value reported by the original runs. ``Controls'' counts deliberately damaged inputs that the program had to reject.}\label{tab:runs}
+\begin{tabularx}{\linewidth}{@{}lYcl@{}}
+\toprule
+Program & Main output & Controls & Digest\\
+\midrule
+\code{exactlp} & 2,846 corpus certificates and 48 test systems & 26 & \code{435423262eab5c66}\\
+\code{system} & 109,375 rows compared & 25 & \code{9a1333c062fb2ac5}\\
+\code{barrier} & 7,371 systems at 81 slopes & 23 & \code{9598a4ad10757a2f}\\
+\code{gi_covers} & 392,531 covers & 18 & \code{62d5afb988e58026}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The script \code{repro/verify_all.py} needs only the Python standard library. It repeats the following steps without using the solver's verdicts or the C++ enumeration:
+\begin{itemize}[leftmargin=*,itemsep=1pt,topsep=3pt]
+\item it expands identity~\eqref{eq:farkas} from the definitions and compares the five rows with the source;
+\item it checks all 7,128 certificates and solutions of the threshold computation against the rows, and all 2,846 corpus certificates;
+\item it evaluates $A$ and $B$ on the larger leaf and the two families of Appendix~\ref{app:families} on their branches;
+\item it repeats the search for covers at $B$ and the optimum in Proposition~\ref{prop:two};
+\item it compares the quoted numbers with the result files, and it damages copies of the package in 21 ways and requires that each copy is rejected for the expected reason.
+\end{itemize}
+Only the exact ranges in Theorem~\ref{thm:limit} are recomputed with the solver itself. No part of this release has been checked by a proof assistant.
+
+\section{Limitations and open questions}\label{sec:limits}
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=3pt]
+\item \textbf{A barrier of the relaxation.} The value $115/137$ is the exact sharpness barrier of a linear-programming relaxation of a local configuration system. It is not the value, an upper bound or a lower bound for $\lim f(k,7)/k$. A feasible point is not a hypergraph, and no counterexample to any statement about $f(k,7)$ is constructed or suggested.
+\item \textbf{Rows are taken as given.} We prove what follows from the rows. That each row holds in every counterexample is a combinatorial statement whose proof is outside this paper.
+\item \textbf{Other rows may help.} Theorem~\ref{thm:joint} covers the listed tests with the listed edges. Tests that construct new edges, or that use other valid relations, are not covered. Rows can also act jointly even if no single one passes the criterion of Proposition~\ref{prop:gain}.
+\item \textbf{Realizability is open.} We do not know whether points of the relaxation near the threshold correspond to actual edge configurations, even locally. We make no claim about this.
+\item \textbf{Slopes below $5/6$.} At $\alpha=5/6$ the constant $\dl$ vanishes, and the system was not designed for smaller slopes. They are not examined.
+\end{itemize}
+
+What would be needed for progress can be stated precisely. A new condition has to fail, or be tight, on the limit points in Theorem~\ref{thm:limit}, where $G$ and $I$ share between $92$ and $101$ of $137$ points. Conditions that compare more than one extremal triple, or that use the whole family rather than a bounded number of edges, are natural candidates, since the present system contains no information of this kind.
+
+\section*{Data and code availability}
+
+All sources, results, certificates and receipts are in version 1.0.0 of the repository
+\begin{center}
+\url{https://github.com/Keven-Crick/erdos-644-115-137-lp-barrier}
+\end{center}
+under the Apache License 2.0. Run \mbox{\texttt{python3 -B repro/verify\_all.py}} for the offline verification and \code{repro/run_all.py} for the full computations.
+
+\appendix
+
+\section{The rows of the system}\label{app:rows}
+
+Notation: $J_1=\JM-2X-Y$ and $J_2=\JM-X-2Y$. The common rows are the following.
+\begin{enumerate}[leftmargin=*,itemsep=2pt,topsep=3pt]
+\item \emph{Coordinates.} $X\ge Y\ge0$, $X\ge0$, $w>0$, $Y-w>0$ and $X-w>0$, $J_1\ge0$, $J_2\ge0$.
+\item \emph{Reply $G$.} $0\le C_1\le J_1$, $C_1\le R$, $D_1\ge0$, $J_1-C_1\le D_1\le J_1+w+R$, $h\ge0$, $\abs{V\cap G}\ge0$.
+\item \emph{Reply $I$.} $0\le C_2\le J_2$, $C_2\le S$, $D_2\ge0$, $J_2-C_2\le D_2\le J_2+w+S$, $h'\ge0$, $\abs{U\cap I}\ge0$.
+\item \emph{Branch of the case analysis.} $\abs{C\cap G}+b_I\ge Q$ and $\abs{E\cap I}+b_G\ge Q$, where $b_G=c_0+3Y-2X-2w-R$ and $b_I=c_0+3X-2Y-2w-S$.
+\item \emph{Closing rows.} $\eps_1>0$, $\eps_2>0$ and~\eqref{eq:closing}. Here $\eps_1=b_G-Q+y+S$ and $\eps_2=b_I-Q+x+R$.
+\item \emph{Regions.} The parts of $B\cap E$, $B\cap C$, $C\cap E$, $U$, $V$ and of $B$ outside $C\cup E$ have the prescribed sums, with $\abs U=K-y-z$ and $\abs V=K-x-z$. The parts of $B\cap G$, $B\cap I$, $C\cap G$, $E\cap I$, $V\cap G$ and $U\cap I$ have the sizes given in Section~\ref{sec:system}. The parts of $G$ and those of $I$ sum to $K$. $G$ and $I$ contain at most $Y-w$ and $X-w$ points of $C\cap E$. All regions are nonnegative.
+\item \emph{Triple $(B,G,I)$.} $s+h+h'<3K-2T$ and $s\le K$.
+\end{enumerate}
+Identities are counted as two inequalities each. Table~\ref{tab:slack} evaluates all rows at $A$ and $B$. The 14 identities between regions have value zero at both points.
+
+\begin{table}[t]
+\centering\small
+\caption{Values of all rows of the branch containing $A$ and $B$, except the 14 region identities. Each entry is the slack at $A$ and at $B$. A star marks a strict row; the three starred rows with slack $0$ at $B$ are those of Remark~\ref{rem:strict}.}\label{tab:slack}
+\begin{tabular}{@{}lrr@{\qquad}lrr@{}}
+\toprule
+Row & $A$ & $B$ & Row & $A$ & $B$\\
+\midrule
+$X-Y$ & 0 & 0 & $b_I+\abs{C\cap G}-Q$ & 8 & 0\\
+$w$ * & 1 & 0 & $b_G+\abs{E\cap I}-Q$ & 3 & 0\\
+$Y-w$, $X-w$ * & 4 & 4 & $\eps_1$, $\eps_2$ * & 8 & 3\\
+$J_1$, $J_2$ & 5 & 0 & $3\eps_1-(x-2f)$ * & 19 & 0\\
+$X$, $Y$ & 5 & 4 & $3\eps_2-(y-2f)$ * & 19 & 0\\
+$C_1$ & 5 & 0 & $Y-w-\abs{C\cap E\cap G}$ & 0 & 0\\
+$J_1-C_1$ & 0 & 0 & $X-w-\abs{C\cap E\cap I}$ & 0 & 0\\
+$D_1$ & 0 & 0 & $3K-2T-(s+h+h')$ * & 20 & 19\\
+$D_1+C_1-J_1$ & 0 & 0 & $K-s$ & 45 & 45\\
+$R-C_1$ & 0 & 3 & $Q-s$ & 5 & 1\\
+$J_1+w+R-D_1$ & 11 & 3 & $Q-h$ & 45 & 58\\
+$h$ & 35 & 35 & $Q-h'$ & 50 & 58\\
+$\abs{V\cap G}$ & 35 & 46 & $2s-Q$ & 70 & 91\\
+$C_2$ & 0 & 0 & $Q-2h$ & 10 & 23\\
+$J_2-C_2$ & 5 & 0 & $Q-2h'$ & 20 & 23\\
+$D_2$ & 5 & 0 & inequality~\eqref{eq:arm} * & 30 & 44\\
+$D_2+C_2-J_2$ & 0 & 0 & $s-y$ & 30 & 39\\
+$S-C_2$ & 5 & 3 & $(L-\dl)-h$ & 5 & 9\\
+$J_2+w+S-D_2$ & 6 & 3 & $(L-\dl)-h'$ & 10 & 9\\
+$h'$ & 30 & 35 & regions & \multicolumn{2}{r@{}}{Table~\ref{tab:points}}\\
+$\abs{U\cap I}$ & 40 & 46 & & &\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Two solution families}\label{app:families}
+
+Let $m=115K-137T$, which is positive exactly below the threshold. Both families have
+\[
+X=Y=\tfrac{\JM}{3},\qquad w=\tfrac{m}{36},\qquad C_1=C_2=u_I=u_\none=v_G=v_\none=0,
+\]
+and no common points of $G$ and $I$ outside $B\cup C\cup E$. The other regions follow from the identities.
+
+\begin{center}\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & $R=S$ & $D_1=D_2$ & $u_{GI}=v_{GI}$ & $s$\\
+\midrule
+Family with $s\le Q$ & $\dl/2$ & $0$ & $L-\dl/2$ & $Q$\\
+Family with $s>Q$ & $0$ & $w$ & $L+w$ & $2L+2w$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent
+On each family every row becomes a linear form in $K$ and $T$, so it is enough to evaluate it at the two ends of the interval. At $(6,5)$ all rows of the respective branch hold strictly where required, and at $(137,115)$ they hold with relaxed signs. Hence both families are solutions for every slope in $[5/6,115/137)$. In both cases $2L-\dl=Q$ explains why the families lie on the two sides of $s=Q$ and why a restriction of $s$ to one side does not lower the threshold.
+
+{\small
+\bibliographystyle{plainnat}
+\bibliography{references}
+}
+
+\end{document}

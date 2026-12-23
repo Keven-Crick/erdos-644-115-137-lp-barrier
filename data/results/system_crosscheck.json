@@ -1,0 +1,24 @@
+{
+  "certificates": 2846,
+  "rows_compared": 109375,
+  "certs_with_identical_rows": 2846,
+  "certs_reverified": 2846,
+  "max_abs_partial_sum_x60": 13538880,
+  "system_hash": "5effb487d38d2801c2b6b6a23c23ed2b9b31f91a6cba76fa8c68021521b95aa5",
+  "slope_hashes": {"137/115": "01cdafea3aa5eac2ed8f954bbad3b07b7df4527865b593505fa3068b457cf959", "193/162": "3c676404157c86294d6643a4155e685be0682d496c96eeb86730376c8e85e6f7", "6/5": "ddee726faea2ffa3273571071c80c271f778e7b01f21456642498f7ba1528f5c"},
+  "controls": {
+    "active_constant_loosened_by_1": {"reverified": 513, "identical": 0, "weights_blind": false},
+    "active_constant_tightened_by_1": {"reverified": 2846, "identical": 0, "weights_blind": true},
+    "active_row_dropped": {"reverified": 1583, "identical": 0, "weights_blind": false},
+    "strict_flags_cleared": {"reverified": 866, "identical": 0, "weights_blind": false},
+    "inequalities_reversed": {"reverified": 448, "identical": 0, "weights_blind": false},
+    "rows_of_193_162": {"reverified": 1057, "identical": 0, "weights_blind": false},
+    "K_and_T_swapped": {"reverified": 2846, "identical": 0, "weights_blind": true},
+    "two_variables_exchanged_in_one_row": {"reverified": 1140, "identical": 1140, "weights_blind": false},
+    "rows_rotated": {"reverified": 0, "identical": 0, "weights_blind": false}
+  },
+  "malformed_labels_refused": 6,
+  "controls_rejected": 10,
+  "controls_total": 10,
+  "verdict": "PASS"
+}
